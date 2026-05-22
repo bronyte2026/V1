@@ -1,0 +1,1378 @@
+<!DOCTYPE html>
+<html lang="lt">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin Panelė - Testų Valdymas</title>
+
+  <link rel="stylesheet" href="style.css">
+
+  <input type="file" id="imageUpload" accept="image/*" style="display:none;">
+
+  <style>
+
+  /* ================= LOGIN SCREEN ================= */
+  .login-overlay{
+    position:fixed;
+    inset:0;
+    background:rgba(0,0,0,0.85);
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    z-index:9999;
+  }
+
+  .login-box{
+    width:100%;
+    max-width:380px;
+    background:#1e2937;
+    padding:30px;
+    border-radius:18px;
+    border:1px solid rgba(148,163,184,0.2);
+    box-shadow:0 20px 60px rgba(0,0,0,0.5);
+  }
+
+  .login-box h2{
+    margin-bottom:10px;
+    color:#e2e8f0;
+  }
+
+  .login-box p{
+    color:#94a3b8;
+    font-size:14px;
+    margin-bottom:15px;
+  }
+
+  .login-box input{
+    width:100%;
+    padding:12px;
+    border-radius:10px;
+    border:1px solid #475569;
+    background:#0f172a;
+    color:#e2e8f0;
+    outline:none;
+    margin-bottom:10px;
+  }
+
+  .login-box button{
+    width:100%;
+    padding:12px;
+    border:none;
+    border-radius:10px;
+    background:#3b82f6;
+    color:white;
+    font-weight:bold;
+    cursor:pointer;
+  }
+
+  .login-box button:hover{
+    background:#2563eb;
+  }
+
+  /* ================= ADMIN PANELĖ ================= */
+
+  .admin-container {
+    max-width: 1300px;
+    margin: 40px auto;
+    padding: 20px;
+    display:none;
+  }
+
+  .admin-header {
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom:25px;
+    padding-bottom:20px;
+    border-bottom:1px solid rgba(148,163,184,0.2);
+  }
+
+  /* ================= TABAI ================= */
+
+  .tab-buttons{
+    display:flex;
+    gap:12px;
+    margin-bottom:25px;
+  }
+
+  .tab-btn{
+    padding:12px 24px;
+    border:none;
+    border-radius:12px;
+    background:#334155;
+    color:#e2e8f0;
+    cursor:pointer;
+    font-weight:600;
+    transition:0.2s;
+  }
+
+  .tab-btn:hover{
+    background:#475569;
+  }
+
+  .tab-btn.active{
+    background:#3b82f6;
+    color:white;
+  }
+
+  /* ================= TEST ITEM ================= */
+
+  .test-item {
+    background: rgba(255,255,255,0.08);
+    backdrop-filter: blur(12px);
+    padding: 22px 28px;
+    border-radius: 20px;
+    margin-bottom: 16px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border: 1px solid rgba(255,255,255,0.1);
+    transition: all 0.3s ease;
+  }
+
+  .test-item:hover {
+    transform: translateY(-4px);
+    background: rgba(255,255,255,0.12);
+    border-color: #60a5fa;
+  }
+
+  /* ================= STATISTIKA ================= */
+
+ /* ================= DASHBOARD ================= */
+
+.stats-cards{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+  gap:18px;
+  margin-bottom:35px;
+}
+
+.stat-card{
+  background:rgba(255,255,255,0.06);
+  border:1px solid rgba(255,255,255,0.08);
+  border-radius:20px;
+  padding:24px;
+  backdrop-filter:blur(12px);
+}
+
+.stat-card h3{
+  margin:0;
+  font-size:0.95rem;
+  color:#94a3b8;
+}
+
+.stat-card .value{
+  margin-top:12px;
+  font-size:2rem;
+  font-weight:700;
+  color:#f8fafc;
+}
+      
+      .stats-table{
+    width:100%;
+    border-collapse:collapse;
+    margin-top:20px;
+    overflow:hidden;
+    border-radius:18px;
+    background:rgba(255,255,255,0.04);
+  }
+
+  .stats-table th{
+    background:#1e2937;
+    color:#e2e8f0;
+    padding:16px;
+    text-align:left;
+    border-bottom:1px solid rgba(148,163,184,0.2);
+  }
+
+  .stats-table td{
+    padding:16px;
+    border-bottom:1px solid rgba(148,163,184,0.1);
+    color:#cbd5e1;
+  }
+
+  .stats-table tr:hover{
+    background:rgba(255,255,255,0.03);
+  }
+
+  /* ================= MODAL ================= */
+
+  .modal {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.9);
+    display: none;
+    align-items: center;
+    justify-content: center;
+    z-index: 1000;
+  }
+
+  .modal-content {
+    background: #1e2937;
+    width: 95%;
+    max-width: 1100px;
+    max-height: 92vh;
+    overflow-y: auto;
+    padding: 35px;
+    border-radius: 24px;
+    border: 1px solid rgba(148,163,184,0.2);
+  }
+
+  /* ================= KLAUSIMAI ================= */
+
+  .question-block {
+    background: #1e2937;
+    border: 2px solid #475569;
+    padding: 25px;
+    margin: 20px 0;
+    border-radius: 20px;
+  }
+
+  .question-block input[type="text"] {
+    background: #334155;
+    color: #e2e8f0;
+    border: 1px solid #475569;
+    border-radius: 10px;
+    padding: 12px 14px;
+  }
+
+  .question-block input[type="text"]:focus {
+    border-color: #60a5fa;
+    outline: none;
+    box-shadow: 0 0 0 3px rgba(96, 165, 250, 0.2);
+  }
+
+  #questionsContainer input[type="checkbox"] {
+    width: 22px;
+    height: 22px;
+    accent-color: #3b82f6;
+    cursor: pointer;
+  }
+
+  .question-block label {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: #e2e8f0;
+    cursor: pointer;
+    font-size: 1.05rem;
+  }
+
+  .secondary-btn {
+    padding: 10px 20px;
+    border-radius: 12px;
+    font-weight: 500;
+  }
+
+  /* ================= BACK BUTTON ================= */
+
+  .back-btn {
+    position: fixed;
+    top: 15px;
+    left: 15px;
+    background: #2c3e50;
+    color: white;
+    padding: 10px 16px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: 600;
+    font-family: Arial, sans-serif;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    transition: 0.2s ease;
+    z-index: 10000;
+  }
+
+  .back-btn:hover {
+    background: #1a242f;
+    transform: translateY(-2px);
+  }
+    /* ================= FIKSUOTI LANGAI SU SCROLL ================= */
+    .stats-container {
+      display: flex;
+      flex-direction: column;
+      height: calc(100vh - 280px);
+      min-height: 400px;
+    }
+    
+    .users-table-wrapper {
+      flex: 1;
+      min-height: 200px;
+      max-height: 45%;
+      overflow-y: auto;
+      margin-bottom: 20px;
+      border-radius: 16px;
+      background: rgba(0,0,0,0.2);
+    }
+    
+    .attempts-table-wrapper {
+      flex: 1;
+      min-height: 200px;
+      max-height: 45%;
+      overflow-y: auto;
+      border-radius: 16px;
+      background: rgba(0,0,0,0.2);
+    }
+    
+    .stats-table {
+      width: 100%;
+      border-collapse: collapse;
+    }
+    
+    .stats-table th {
+      position: sticky;
+      top: 0;
+      background: #1e2937;
+      z-index: 10;
+      padding: 12px;
+      font-size: 0.85rem;
+    }
+    
+    .stats-table td {
+      padding: 10px 12px;
+      font-size: 0.85rem;
+    }
+    
+    /* Dashboard kortelės - kompaktiškos */
+    .stats-cards {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 12px;
+      margin-bottom: 20px;
+    }
+    
+    .stat-card {
+      padding: 12px;
+    }
+    
+    .stat-card .value {
+      font-size: 1.5rem;
+      margin-top: 5px;
+    }
+    
+    .stat-card h3 {
+      font-size: 0.75rem;
+    }
+    
+    /* Tab turinio aukštis */
+    #tab-stats {
+      height: calc(100vh - 180px);
+      overflow-y: auto;
+    }
+    
+    /* Responsive */
+    @media (max-width: 768px) {
+      .stats-cards {
+        grid-template-columns: repeat(2, 1fr);
+      }
+      
+      .users-table-wrapper,
+      .attempts-table-wrapper {
+        max-height: 35%;
+      }
+    }
+            /* ================= MODERN STATISTIKOS LAYOUT ================= */
+    .stats-modern-container {
+      display: flex;
+      flex-direction: column;
+      gap: 25px;
+    }
+    
+    .stats-section {
+      background: rgba(255,255,255,0.04);
+      border-radius: 20px;
+      overflow: hidden;
+      border: 1px solid rgba(255,255,255,0.08);
+    }
+    
+    .stats-section-header {
+      background: rgba(59, 130, 246, 0.2);
+      padding: 15px 20px;
+      border-bottom: 1px solid rgba(255,255,255,0.1);
+    }
+    
+    .stats-section-header h3 {
+      margin: 0;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 1.1rem;
+      color: #60a5fa;
+    }
+    
+    .stats-section-header h3 span {
+      font-size: 1.2rem;
+    }
+    
+    .stats-table-modern {
+      width: 100%;
+      border-collapse: collapse;
+    }
+    
+    .stats-table-modern th {
+      background: #1e2937;
+      color: #94a3b8;
+      padding: 14px 16px;
+      text-align: left;
+      font-size: 0.75rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+    
+    .stats-table-modern td {
+      padding: 12px 16px;
+      color: #e2e8f0;
+      font-size: 0.85rem;
+      border-bottom: 1px solid rgba(255,255,255,0.05);
+    }
+    
+    .stats-table-modern tr:hover td {
+      background: rgba(96, 165, 250, 0.1);
+    }
+    
+    /* Scroll wrapper - FIKSUOTO AUKŠČIO SU SCROLLBAR */
+    .scroll-wrapper {
+      max-height: 280px;
+      overflow-y: auto;
+      overflow-x: auto;
+    }
+    
+    /* Modern Scrollbar */
+    .scroll-wrapper::-webkit-scrollbar {
+      width: 6px;
+      height: 6px;
+    }
+    
+    .scroll-wrapper::-webkit-scrollbar-track {
+      background: #1e2937;
+      border-radius: 10px;
+    }
+    
+    .scroll-wrapper::-webkit-scrollbar-thumb {
+      background: #475569;
+      border-radius: 10px;
+    }
+    
+    .scroll-wrapper::-webkit-scrollbar-thumb:hover {
+      background: #60a5fa;
+    }
+    
+    /* User cell with avatar */
+    .user-cell {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    
+    .user-avatar {
+      width: 32px;
+      height: 32px;
+      background: linear-gradient(135deg, #3b82f6, #8b5cf6);
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 0.8rem;
+    }
+    
+    /* Badges */
+    .badge {
+      display: inline-block;
+      padding: 4px 10px;
+      border-radius: 20px;
+      font-size: 0.7rem;
+      font-weight: 600;
+    }
+    
+    .badge-high {
+      background: rgba(34, 197, 94, 0.2);
+      color: #4ade80;
+    }
+    
+    .badge-mid {
+      background: rgba(245, 158, 11, 0.2);
+      color: #fbbf24;
+    }
+    
+    .badge-low {
+      background: rgba(239, 68, 68, 0.2);
+      color: #f87171;
+    }
+    
+    /* Score cell */
+    .score-cell {
+      font-weight: 600;
+      font-family: monospace;
+      font-size: 0.9rem;
+    }
+    
+    /* Test name ellipsis */
+    .test-name {
+      max-width: 250px;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+    }
+    
+    /* Responsive */
+    @media (max-width: 768px) {
+      .scroll-wrapper {
+        max-height: 220px;
+      }
+      
+      .stats-table-modern th,
+      .stats-table-modern td {
+        padding: 10px 12px;
+        font-size: 0.75rem;
+      }
+      
+      .test-name {
+        max-width: 120px;
+      }
+    }
+      
+          /* ================= SUNKIAUSI KLAUSIMAI ================= */
+    .hardest-questions-container {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+    
+    .hardest-section {
+      background: rgba(255,255,255,0.04);
+      border-radius: 20px;
+      overflow: hidden;
+      border: 1px solid rgba(255,255,255,0.08);
+    }
+    
+    .hardest-section-header {
+      background: rgba(239, 68, 68, 0.15);
+      padding: 15px 20px;
+      border-bottom: 1px solid rgba(255,255,255,0.1);
+    }
+    
+    .hardest-section-header h3 {
+      margin: 0;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 1.1rem;
+      color: #f87171;
+    }
+    
+    /* Klausimo kortelė */
+    .question-card-item {
+      cursor: pointer;
+      transition: all 0.2s ease;
+      border-left: 3px solid transparent;
+    }
+    
+    .question-card-item:hover {
+      background: rgba(239, 68, 68, 0.08);
+      border-left-color: #ef4444;
+    }
+    
+    .question-preview {
+      display: flex;
+      align-items: center;
+      gap: 15px;
+    }
+    
+    .question-number {
+      width: 40px;
+      height: 40px;
+      background: rgba(239, 68, 68, 0.2);
+      border-radius: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: bold;
+      color: #f87171;
+    }
+    
+    .question-info {
+      flex: 1;
+    }
+    
+    .question-text-preview {
+      font-size: 0.9rem;
+      margin-bottom: 6px;
+      color: #e2e8f0;
+    }
+    
+    .question-meta {
+      display: flex;
+      gap: 15px;
+      font-size: 0.7rem;
+    }
+    
+    .question-meta span {
+      display: flex;
+      align-items: center;
+      gap: 4px;
+    }
+    
+    .test-tag {
+      background: #3b82f6;
+      padding: 2px 8px;
+      border-radius: 12px;
+      color: white;
+    }
+    
+    /* Klausimo modalas */
+    .question-modal {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: rgba(0,0,0,0.95);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      z-index: 10001;
+    }
+    
+    .question-modal-content {
+      background: #1e293b;
+      width: 90%;
+      max-width: 700px;
+      max-height: 85vh;
+      overflow-y: auto;
+      border-radius: 24px;
+      border: 1px solid rgba(255,255,255,0.1);
+      padding: 30px;
+    }
+    
+    .question-modal-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 20px;
+      padding-bottom: 15px;
+      border-bottom: 1px solid rgba(255,255,255,0.1);
+    }
+    
+    .question-modal-header h2 {
+      margin: 0;
+      font-size: 1.3rem;
+      color: #f87171;
+    }
+    
+    .close-modal-btn {
+      background: none;
+      border: none;
+      color: #94a3b8;
+      font-size: 1.8rem;
+      cursor: pointer;
+    }
+    
+    .close-modal-btn:hover {
+      color: white;
+    }
+    
+    .modal-question-text {
+      font-size: 1.2rem;
+      margin-bottom: 20px;
+      line-height: 1.4;
+    }
+    
+    .modal-question-image {
+      text-align: center;
+      margin-bottom: 20px;
+    }
+    
+    .modal-question-image img {
+      max-width: 100%;
+      max-height: 250px;
+      border-radius: 12px;
+    }
+    
+    .modal-options {
+      margin: 20px 0;
+    }
+    
+    .modal-option {
+      padding: 12px;
+      margin: 8px 0;
+      background: #334155;
+      border-radius: 12px;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    
+    .modal-option.correct-option {
+      background: rgba(34, 197, 94, 0.2);
+      border-left: 3px solid #22c55e;
+    }
+    
+    .modal-option-letter {
+      font-weight: bold;
+      min-width: 30px;
+    }
+    
+    .modal-test-info {
+      margin-top: 20px;
+      padding: 15px;
+      background: #0f172a;
+      border-radius: 12px;
+      font-size: 0.85rem;
+    }
+      
+          /* ================= SUNKIAUSI KLAUSIMAI - KOMPAKTIŠKAS ================= */
+    #tab-hardest .stats-table-modern {
+      font-size: 0.8rem;
+    }
+    
+    #tab-hardest .stats-table-modern th,
+    #tab-hardest .stats-table-modern td {
+      padding: 8px 10px;
+    }
+    
+    #tab-hardest .question-number {
+      width: 30px;
+      height: 30px;
+      font-size: 0.8rem;
+    }
+    
+    #tab-hardest .question-text-preview {
+      font-size: 0.8rem;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      max-width: 350px;
+    }
+    
+    #tab-hardest .badge {
+      font-size: 0.65rem;
+      padding: 2px 8px;
+    }
+    
+    #tab-hardest .test-tag {
+      font-size: 0.7rem;
+      padding: 2px 8px;
+      white-space: nowrap;
+      display: inline-block;
+      max-width: 140px;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+    
+    /* Lentelės stulpelio pločiai */
+    #tab-hardest .stats-table-modern th:nth-child(1),
+    #tab-hardest .stats-table-modern td:nth-child(1) {
+      width: 50px;
+    }
+    
+    #tab-hardest .stats-table-modern th:nth-child(2) {
+      width: auto;
+    }
+    
+    #tab-hardest .stats-table-modern th:nth-child(3),
+    #tab-hardest .stats-table-modern td:nth-child(3),
+    #tab-hardest .stats-table-modern th:nth-child(4),
+    #tab-hardest .stats-table-modern td:nth-child(4),
+    #tab-hardest .stats-table-modern th:nth-child(5),
+    #tab-hardest .stats-table-modern td:nth-child(5) {
+      width: 80px;
+      text-align: center;
+    }
+    
+    #tab-hardest .stats-table-modern th:nth-child(6),
+    #tab-hardest .stats-table-modern td:nth-child(6) {
+      width: 140px;
+    }
+    
+    /* Scroll wrapper aukštis */
+    #hardestScrollWrapper {
+      max-height: 400px;
+      overflow-y: auto;
+    }
+    
+    /* Responsive */
+    @media (max-width: 900px) {
+      #tab-hardest .question-text-preview {
+        max-width: 200px;
+      }
+      
+      #tab-hardest .test-tag {
+        max-width: 100px;
+      }
+    }
+    
+    @media (max-width: 768px) {
+      #tab-hardest .question-text-preview {
+        max-width: 150px;
+      }
+    }
+          /* ================= APRIBOJAME SUNKIAUSIŲ KLAUSIMŲ PLOTĮ ================= */
+    #tab-hardest {
+      max-width: 1300px;
+      margin: 0 auto;
+    }
+    
+    #tab-hardest .hardest-questions-container {
+      width: 100%;
+    }
+    
+    /* Lentelė neplinta per daug */
+    #tab-hardest .stats-table-modern {
+      table-layout: fixed;
+      width: 100%;
+    }
+    
+    /* Stulpelių pločiai procentais */
+    #tab-hardest .stats-table-modern th:nth-child(1),
+    #tab-hardest .stats-table-modern td:nth-child(1) {
+      width: 5%;
+    }
+    
+    #tab-hardest .stats-table-modern th:nth-child(2),
+    #tab-hardest .stats-table-modern td:nth-child(2) {
+      width: 45%;
+    }
+    
+    #tab-hardest .stats-table-modern th:nth-child(3),
+    #tab-hardest .stats-table-modern td:nth-child(3) {
+      width: 10%;
+    }
+    
+    #tab-hardest .stats-table-modern th:nth-child(4),
+    #tab-hardest .stats-table-modern td:nth-child(4) {
+      width: 10%;
+    }
+    
+    #tab-hardest .stats-table-modern th:nth-child(5),
+    #tab-hardest .stats-table-modern td:nth-child(5) {
+      width: 10%;
+    }
+    
+    #tab-hardest .stats-table-modern th:nth-child(6),
+    #tab-hardest .stats-table-modern td:nth-child(6) {
+      width: 20%;
+    }
+    
+    /* Klausimo tekstas neplinta */
+    #tab-hardest .question-text-preview {
+      max-width: 100%;
+      white-space: normal;
+      word-break: break-word;
+      line-height: 1.3;
+    }
+    
+    /* Testo pavadinimo apribojimas */
+    #tab-hardest .test-tag {
+      display: inline-block;
+      max-width: 100%;
+      white-space: normal;
+      word-break: break-word;
+      line-height: 1.3;
+      text-align: left;
+    }
+    
+    /* Lentelės ląstelės su tekstu */
+    #tab-hardest .stats-table-modern td:nth-child(2) {
+      word-break: break-word;
+    }
+  /* Visi tab'ai vienodo pločio */
+  #tab-tests,
+  #tab-stats,
+  #tab-hardest {
+    max-width: 100%;
+    overflow-x: auto;
+  }
+  </style>
+</head>
+
+<body>
+
+<a href="index.html" class="back-btn">Grįžti į testus</a>
+
+<!-- LOGIN -->
+<div class="login-overlay" id="loginScreen">
+  <div class="login-box">
+    <h2>🔐 Admin prisijungimas</h2>
+    <p>Įveskite slaptažodį</p>
+
+    <input type="password" id="passInput" placeholder="Slaptažodis">
+
+    <button onclick="login()">Prisijungti</button>
+
+    <p id="error" style="color:#f87171"></p>
+  </div>
+</div>
+
+<!-- ADMIN -->
+<div class="admin-container" id="adminPanel">
+
+  <div class="admin-header">
+    <h1>🛠 Testų Administratorius</h1>
+
+    <button onclick="newTest()" class="primary-btn">
+      + Naujas Testas
+    </button>
+  </div>
+
+  <!-- TABAI -->
+ <div class="tab-buttons">
+  <button class="tab-btn active" onclick="showTab(0)">📋 Testai</button>
+  <button class="tab-btn" onclick="showTab(1)">📊 Statistika</button>
+  <button class="tab-btn" onclick="showTab(2)">🔥 Sunkiausi klausimai</button>
+</div>
+
+ <!-- TESTAI -->
+<div id="tab-tests">
+  <div id="testListAdmin" class="test-list"></div>
+</div>
+
+<!-- STATISTIKA -->
+<div id="tab-stats" style="display:none;">
+  
+  <!-- Dashboard kortelės -->
+  <div id="statsCards" class="stats-cards"></div>
+
+  <div class="stats-modern-container">
+    
+    <!-- Vartotojų sąrašo sekcija -->
+    <div class="stats-section">
+      <div class="stats-section-header">
+        <h3>
+          <span>👥</span> Vartotojai
+          <span style="font-size:0.7rem; background:#334155; padding:2px 8px; border-radius:20px; margin-left:auto;" id="usersCount">0</span>
+        </h3>
+      </div>
+      <div class="scroll-wrapper" id="usersScrollWrapper">
+        <div id="statsContent">
+          <div style="padding:20px; text-align:center; color:#94a3b8;">Kraunama...</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Paskutinių bandymų sekcija -->
+    <div class="stats-section">
+      <div class="stats-section-header">
+        <h3>
+          <span>🕒</span> Paskutiniai bandymai
+          <span style="font-size:0.7rem; background:#334155; padding:2px 8px; border-radius:20px; margin-left:auto;" id="attemptsCount">0</span>
+        </h3>
+      </div>
+      <div class="scroll-wrapper" id="attemptsScrollWrapper">
+        <div id="recentAttempts">
+          <div style="padding:20px; text-align:center; color:#94a3b8;">Kraunama...</div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+
+
+<!-- SUNKIAUSI KLAUSIMAI -->
+<div id="tab-hardest" style="display:none;">
+  <div class="hardest-questions-container">
+    <div class="hardest-section">
+      <div class="hardest-section-header">
+        <h3>
+          <span>🔥</span> Sunkiausi klausimai (pagal sėkmės procentą)
+          <span style="font-size:0.7rem; background:#334155; padding:2px 8px; border-radius:20px; margin-left:auto;" id="hardestCount">0</span>
+        </h3>
+      </div>
+      <div class="scroll-wrapper" id="hardestScrollWrapper">
+        <div id="hardestQuestionsContent">
+          <div style="padding:20px; text-align:center; color:#94a3b8;">⏳ Kraunama...</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- KLAUSIMO MODALAS -->
+<div id="questionModal" class="question-modal">
+  <div class="question-modal-content">
+    <div class="question-modal-header">
+      <h2>📋 Klausimo detalės</h2>
+      <button class="close-modal-btn" onclick="closeQuestionModal()">&times;</button>
+    </div>
+    <div id="modalQuestionBody">
+      Kraunama...
+    </div>
+  </div>
+</div>
+
+</div>
+
+<!-- MODAL -->
+<div id="testModal" class="modal">
+  <div class="modal-content">
+
+    <h2 id="modalTitle">Naujas Testas</h2>
+
+    <label>Testo pavadinimas:</label>
+
+    <input
+      type="text"
+      id="testTitleInput"
+      style="width:100%; padding:12px; margin:8px 0 20px 0; border-radius:8px;"
+    >
+
+    <label>Laikas (minutėmis):</label>
+
+    <input
+      type="number"
+      id="timeLimitInput"
+      value="30"
+      style="width:100%; padding:12px; margin:8px 0 20px 0; border-radius:8px;"
+    >
+
+    <hr>
+
+    <h3>Klausimai</h3>
+
+    <div id="questionsContainer"></div>
+
+    <button onclick="addNewQuestion()" class="secondary-btn">
+      + Pridėti klausimą
+    </button>
+
+    <br><br>
+
+    <button onclick="saveTestToServer()" class="primary-btn">
+      💾 Išsaugoti
+    </button>
+
+    <button onclick="closeModal()" class="secondary-btn">
+      Atšaukti
+    </button>
+
+  </div>
+</div>
+
+<script src="admin-script.js"></script>
+
+<script>
+
+const ADMIN_PASSWORD = "bronyte";
+
+/* ================= LOGIN ================= */
+function login(){
+  const val = document.getElementById("passInput").value;
+  const err = document.getElementById("error");
+  if(val === ADMIN_PASSWORD){
+    document.getElementById("loginScreen").style.display = "none";
+    document.getElementById("adminPanel").style.display = "block";
+    if(typeof loadAdminTests === "function") loadAdminTests();
+    loadStats();
+    loadHardestQuestions();
+  } else {
+    err.textContent = "Neteisingas slaptažodis!";
+  }
+}
+
+/* ================= TABAI ================= */
+function showTab(tab) {
+  document.getElementById('tab-tests').style.display = tab === 0 ? 'block' : 'none';
+  document.getElementById('tab-stats').style.display = tab === 1 ? 'block' : 'none';
+  document.getElementById('tab-hardest').style.display = tab === 2 ? 'block' : 'none';
+  document.querySelectorAll('.tab-btn').forEach((btn, i) => {
+    btn.classList.toggle('active', i === tab);
+  });
+  if (tab === 2) loadHardestQuestions();
+}
+
+/* ================= STATISTIKA ================= */
+async function loadStats(){
+  const container = document.getElementById("statsContent");
+  const cards = document.getElementById("statsCards");
+  const recentBox = document.getElementById("recentAttempts");
+  const usersCountSpan = document.getElementById("usersCount");
+  const attemptsCountSpan = document.getElementById("attemptsCount");
+
+  container.innerHTML = "<div style='padding:20px; text-align:center;'>⏳ Kraunama statistika...</div>";
+
+  try{
+    const res = await fetch("api/get-stats.php?v=" + Date.now());
+    const data = await res.json();
+
+    if(!data.success) throw new Error(data.error);
+      
+    /* DASHBOARD */
+    const totalUsers = data.users.length;
+    const totalAttempts = data.users.reduce((sum, u) => sum + parseInt(u.attempts_count || 0), 0);
+    const avgScore = data.users.length > 0 ? (data.users.reduce((sum, u) => sum + parseFloat(u.avg_percent || 0), 0) / data.users.length).toFixed(1) : 0;
+    let bestUser = null;
+    data.users.forEach(u => {
+      if(!bestUser || parseFloat(u.best_score || 0) > parseFloat(bestUser.best_score || 0)) bestUser = u;
+    });
+
+    cards.innerHTML = `
+      <div class="stat-card"><h3>👥 Vartotojai</h3><div class="value">${totalUsers}</div></div>
+      <div class="stat-card"><h3>📝 Bandymai</h3><div class="value">${totalAttempts}</div></div>
+      <div class="stat-card"><h3>📈 Vidurkis</h3><div class="value">${avgScore}%</div></div>
+      <div class="stat-card"><h3>🏆 Geriausias</h3><div class="value">${bestUser ? parseFloat(bestUser.best_score || 0).toFixed(0) + "%" : "-"}</div></div>
+    `;
+
+    // Atnaujiname skaičius header'iuose
+    if (usersCountSpan) usersCountSpan.innerText = totalUsers;
+    if (attemptsCountSpan) attemptsCountSpan.innerText = data.recent_attempts.length;
+
+    /* VARTOTOJŲ LENTELĖ - moderni */
+    let html = `<table class="stats-table-modern"><thead><tr>`;
+    html += `<th>Vartotojas</th><th>Bandymų</th><th>Vidurkis</th><th>Geriausias</th><th>Sukurtas</th>`;
+    html += `</thead><tbody>`;
+    
+    data.users.forEach(user => {
+      let avgClass = '';
+      let avgValue = user.avg_percent ? parseFloat(user.avg_percent).toFixed(1) : 0;
+      if (avgValue >= 70) avgClass = 'badge-high';
+      else if (avgValue >= 50) avgClass = 'badge-mid';
+      else if (avgValue > 0) avgClass = 'badge-low';
+      
+      let bestClass = '';
+      let bestValue = user.best_score ? parseFloat(user.best_score).toFixed(1) : 0;
+      if (bestValue >= 70) bestClass = 'badge-high';
+      else if (bestValue >= 50) bestClass = 'badge-mid';
+      else if (bestValue > 0) bestClass = 'badge-low';
+      
+      html += `<tr>
+        <td>
+          <div class="user-cell">
+            <div class="user-avatar">${user.name.charAt(0).toUpperCase()}</div>
+            <strong>${user.name}</strong>
+          </div>
+        </td>
+        <td>${user.attempts_count}</td>
+        <td><span class="badge ${avgClass}">${user.avg_percent ? parseFloat(user.avg_percent).toFixed(1) + "%" : "-"}</span></td>
+        <td><span class="badge ${bestClass}">${user.best_score ? parseFloat(user.best_score).toFixed(1) + "%" : "-"}</span></td>
+        <td>${user.created_at.substring(0,16)}</td>
+      </tr>`;
+    });
+    html += `</tbody></table>`;
+    container.innerHTML = html;
+
+    /* PASKUTINIŲ BANDYMŲ LENTELĖ */
+    let recentHtml = `<table class="stats-table-modern"><thead><tr>`;
+    recentHtml += `<th>Vartotojas</th><th>Testas</th><th>Rezultatas</th><th>Laikas</th><th>Data</th>`;
+    recentHtml += `</thead><tbody>`;
+    
+    data.recent_attempts.forEach(a => {
+      let testTitle = a.test_title || '';
+      let scoreClass = '';
+      let scoreValue = a.percent || 0;
+      if (scoreValue >= 70) scoreClass = 'badge-high';
+      else if (scoreValue >= 50) scoreClass = 'badge-mid';
+      else if (scoreValue > 0) scoreClass = 'badge-low';
+      
+      recentHtml += `<tr>
+        <td><div class="user-cell"><div class="user-avatar" style="background:#475569;">${a.name.charAt(0).toUpperCase()}</div>${a.name}</div></td>
+        <td class="test-name" title="${testTitle}">${testTitle.length > 40 ? testTitle.substring(0,40) + '...' : testTitle}</td>
+        <td><span class="badge ${scoreClass} score-cell">${a.percent}%</span></td>
+        <td>${Math.floor(a.time_taken / 60)}m ${a.time_taken % 60}s</td>
+        <td>${a.completed_at.substring(0,16)}</td>
+      </tr>`;
+    });
+    recentHtml += `</tbody></table>`;
+    recentBox.innerHTML = recentHtml;
+
+  } catch(e){
+    container.innerHTML = `<div style="padding:20px; text-align:center; color:#f87171;">❌ Klaida kraunant statistiką</div>`;
+    console.error(e);
+  }
+}
+
+/* ================= SUNKIAUSI KLAUSIMAI ================= */
+async function loadHardestQuestions() {
+  const container = document.getElementById('hardestQuestionsContent');
+  const countSpan = document.getElementById('hardestCount');
+  
+  container.innerHTML = '<div style="padding:20px; text-align:center; color:#94a3b8;">⏳ Kraunama sunkiausi klausimai...</div>';
+  
+  try {
+    const res = await fetch('api/get-hardest-questions.php?v=' + Date.now());
+    const data = await res.json();
+    
+    if (!data.success) throw new Error(data.error || 'Klaida');
+    
+    if (!data.questions || data.questions.length === 0) {
+      container.innerHTML = `<div style="padding:20px; text-align:center; color:#94a3b8;">📋 Dar nepakanka duomenų statistikai.</div>`;
+      if (countSpan) countSpan.innerText = '0';
+      return;
+    }
+    
+    if (countSpan) countSpan.innerText = data.questions.length;
+    
+   let html = `<table class="stats-table-modern"><thead><th>#</th><th>Klausimas</th><th>Bandymų</th><th>Klaidų</th><th>Sėkmė</th><th>Testas</th></thead><tbody>`;
+    
+    data.questions.forEach((q, index) => {
+      let color = '#22c55e';
+      let bgClass = '';
+      if (q.success_rate < 50) {
+        color = '#ef4444';
+        bgClass = 'badge-low';
+      } else if (q.success_rate < 70) {
+        color = '#f59e0b';
+        bgClass = 'badge-mid';
+      } else {
+        bgClass = 'badge-high';
+      }
+      
+      // Sukuriame klausimo objektą modal'ui
+      const questionData = {
+        text: q.question_text,
+        image: q.image || null,
+        options: q.options || [],
+        correct: q.correct_answers ? (Array.isArray(q.correct_answers) ? q.correct_answers : JSON.parse(q.correct_answers || '[]')) : [],
+        test_name: q.test_name || 'Nežinomas testas'
+      };
+      
+      html += `<tr class="question-card-item" onclick='showQuestionModal(${JSON.stringify(questionData).replace(/'/g, "&#39;")})' style="cursor:pointer;">`;
+      html += `<td style="width:50px;"><div class="question-number">${index + 1}</div></td>`;
+      html += `<td><div class="question-info"><div class="question-text-preview">${escapeHtml(q.question_text.substring(0, 60))}${q.question_text.length > 60 ? '...' : ''}</div></div></td>`;
+      html += `<td style="width:80px; text-align:center;">${q.total_attempts}</td>`;
+      html += `<td style="width:80px; text-align:center;"><strong style="color:#ef4444;">${q.wrong_count}</strong></td>`;
+      html += `<td style="width:80px; text-align:center;"><span class="badge ${bgClass}">${q.success_rate}%</span></td>`;
+      html += `<td style="width:150px;"><span class="test-tag">${escapeHtml(q.test_name || '—')}</span></td>`;
+      html += `</tr>`;
+    });
+    
+    html += `</tbody></table>`;
+    container.innerHTML = html;
+    
+  } catch(e) {
+    console.error(e);
+    container.innerHTML = `<div style="padding:20px; text-align:center; color:#f87171;">❌ Klaida kraunant statistiką</div>`;
+  }
+}
+
+/* ================= KLAUSIMO MODALAS ================= */
+function showQuestionModal(question) {
+  const modal = document.getElementById('questionModal');
+  const body = document.getElementById('modalQuestionBody');
+  
+  // Generate options HTML
+  let optionsHtml = '<div class="modal-options"><h4>📝 Atsakymų variantai:</h4>';
+  if (question.options && question.options.length > 0) {
+    question.options.forEach((opt, i) => {
+      const isCorrect = question.correct && question.correct.includes(i);
+      const letter = String.fromCharCode(65 + i);
+      optionsHtml += `
+        <div class="modal-option ${isCorrect ? 'correct-option' : ''}">
+          <span class="modal-option-letter">${letter}.</span>
+          <span>${escapeHtml(opt)}</span>
+          ${isCorrect ? '<span style="margin-left:auto; color:#22c55e;">✓ Teisingas</span>' : ''}
+        </div>
+      `;
+    });
+  } else {
+    optionsHtml += '<p style="color:#94a3b8;">Nėra atsakymų variantų</p>';
+  }
+  optionsHtml += '</div>';
+  
+  // Teisingų atsakymų santrauka
+  let correctSummary = '';
+  if (question.correct && question.correct.length > 1) {
+    const correctLetters = question.correct.map(i => String.fromCharCode(65 + i)).join(', ');
+    correctSummary = `<div style="margin-top:15px; padding:12px; background:#0f172a; border-radius:12px;">
+      <strong>✅ Teisingi atsakymai:</strong> ${correctLetters} (${question.correct.length} atsakymai)
+    </div>`;
+  } else if (question.correct && question.correct.length === 1) {
+    const correctLetter = String.fromCharCode(65 + question.correct[0]);
+    correctSummary = `<div style="margin-top:15px; padding:12px; background:#0f172a; border-radius:12px;">
+      <strong>✅ Teisingas atsakymas:</strong> ${correctLetter}
+    </div>`;
+  }
+  
+  body.innerHTML = `
+    <div class="modal-question-text">
+      <strong>📖 Klausimas:</strong><br>
+      ${escapeHtml(question.text)}
+    </div>
+    ${question.image ? `<div class="modal-question-image"><img src="${question.image}" alt="Klausimo paveikslėlis" onerror="this.style.display='none'"></div>` : ''}
+    ${optionsHtml}
+    ${correctSummary}
+           <div class="modal-test-info">
+      <span>📂 Testas: <strong>${escapeHtml(question.test_name || 'Nežinomas')}</strong></span>
+      <button onclick="editTestFromHardest('${escapeHtml(question.test_name || '')}', '${escapeHtml(question.text).replace(/'/g, "\\'")}')" style="margin-top:12px; width:100%; padding:10px; background:#3b82f6; color:white; border:none; border-radius:10px; cursor:pointer;">
+        ✏️ Redaguoti šį testą
+      </button>
+    </div>
+  `;
+  
+  modal.style.display = 'flex';
+}
+
+function closeQuestionModal() {
+  document.getElementById('questionModal').style.display = 'none';
+}
+
+/* ================= REDAGUOTI TESTĄ IŠ SUNKIAUSIŲ KLAUSIMŲ ================= */
+function editTestFromHardest(testName, questionText) {
+  console.log("editTestFromHardest called with:", testName, questionText);
+  
+  // Uždarome modalą
+  closeQuestionModal();
+  
+  // Persijungiame į Testai tab'ą
+  showTab(0);
+  
+  // Palaukiame kol atsiras testų sąrašas
+  setTimeout(async () => {
+    try {
+      // Gauname testų sąrašą
+      const res = await fetch('api/get-tests.php?v=' + Date.now());
+      const data = await res.json();
+      
+      console.log("Tests loaded:", data);
+      
+      if (!data.success || !data.tests) return;
+      
+      // Randame testą pagal pavadinimą
+      const testToEdit = data.tests.find(t => t.title === testName);
+      
+      console.log("Found test:", testToEdit);
+      
+      if (!testToEdit) {
+        alert(`Testas "${testName}" nerastas!`);
+        return;
+      }
+      
+      // Atidarome redagavimo modalą
+      if (typeof editTest === 'function') {
+        editTest(testToEdit.id, questionText);
+      } else {
+        console.error("editTest function not found");
+        alert("Redagavimo funkcija nerasta!");
+      }
+    } catch(err) {
+      console.error("Error in editTestFromHardest:", err);
+      alert("Klaida: " + err.message);
+    }
+  }, 200);
+} 
+    
+// Escape HTML special characters
+function escapeHtml(text) {
+  if (!text) return '';
+  const div = document.createElement('div');
+  div.textContent = text;
+  return div.innerHTML;
+}
+
+// Uždaryti modalą paspaudus Escape
+document.addEventListener('keydown', function(e) {
+  if (e.key === 'Escape') {
+    closeQuestionModal();
+  }
+});
+
+</script>
+
+</body>
+</html>

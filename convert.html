@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="lt">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TXT → JSON testų konverteris</title>
+  <!-- ... (tas pats stilius kaip anksčiau) ... -->
+</head>
+<body>
+<!-- ... (tas pats HTML iki <script>) ... -->
+
+<script>
+let generatedJson = null;
+
+function convertTxt() {
+  const text = document.getElementById('txtInput').value.trim();
+  const lines = text.split('\n').map(l => l.trim()).filter(l => l);
+
+  let title = 'Siuvimo operatoriaus testas';
+  let timeLimit = 90;
+  let questions = [];
+  let i = 0;
+
+  while (i < lines.length) {
+    const line = lines[i];
+
+    if (line.startsWith('PAVADINIMAS:')) {
+      title = line.replace('PAVADINIMAS:', '').trim();
+    }
+    else if (line.startsWith('LAIKAS:')) {
+      timeLimit = parseInt(line.replace('LAIKAS:', '').trim()) || 90;
+    }
+    else if (line.startsWith('KLAUSIMAS:')) {
+      const questionText = line.replace('KLAUSIMAS:', '').trim();
+      const options = [];
+      let correct = [];
+
+      i++;
+      while (i < lines.length && !lines[i].startsWith('TEISINGAS:')) {
+        if (/^[A-Z]\)/.test(lines[i])) {
+          options.push(lines[i].substring(2).trim());
+        }
+        i++;
+      }
+
+      if (i < lines.length && lines[i].startsWith('TEISINGAS:')) {
+        let corrStr = lines[i].replace('TEISINGAS:', '').trim().toUpperCase();
+        // Palaiko: "B", "A, C", "A B C", "A,C,E"
+        const letters = corrStr.split(/[, ]+/).filter(l => /^[A-Z]$/.test(l));
+        correct = letters.map(l => l.charCodeAt(0) - 65);
+      }
+
+      questions.push({
+        question: questionText,
+        options: options,
+        correct: correct
+      });
+    }
+    i++;
+  }
+
+  generatedJson = {
+    title: title,
+    timeLimit: timeLimit,
+    questions: questions
+  };
+
+  document.getElementById('output').textContent = JSON.stringify(generatedJson, null, 2);
+
+  const fileName = prompt('Įvesk failo pavadinimą (pvz: testas3.json):', 'testas3.json');
+  if (fileName) {
+    document.getElementById('testEntry').textContent = JSON.stringify({
+      title: title,
+      timeLimit: timeLimit,
+      file: fileName
+    }, null, 2);
+  }
+}
+
+function downloadJson() {
+  if (!generatedJson) return alert('Pirmiausia konvertuok tekstą!');
+  const blob = new Blob([JSON.stringify(generatedJson, null, 2)], { type: 'application/json' });
+  const url = URL.createObjectURL(blob);
+  const a = document.createElement('a');
+  a.href = url;
+  a.download = 'testas.json';
+  a.click();
+  URL.revokeObjectURL(url);
+}
+</script>
+</body>
+</html>
