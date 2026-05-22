@@ -1,0 +1,367 @@
+{
+    "title": "Siuvėjo-operatoriaus testas Nr. 1 – Įvadas į profesiją ir pasiruošimas procesams",
+    "timeLimit": 30,
+    "questions": [
+        {
+            "question": "Kokia siuvėjo-operatoriaus mokymo programos paskirtis?",
+            "image": null,
+            "options": [
+                "Supažindinti su siuvėjo darbo vieta",
+                "Paruošti kvalifikuotą siuvėją-operatorių",
+                "Išmokyti moksleivius organizuoti siuvimo verslą"
+            ],
+            "correct": [
+                1
+            ]
+        },
+        {
+            "question": "Kvalifikuotas siuvėjas-operatorius gebės:",
+            "image": null,
+            "options": [
+                "Pasiruošti siuvimo procesams, siūti siuvinio detales",
+                "Siuvėti pagal individualius užsakymus",
+                "Konstruoti siuvinius"
+            ],
+            "correct": [
+                0
+            ]
+        },
+        {
+            "question": "Siuvėjui-operatoriui būtinos šios asmeninės savybės:",
+            "image": null,
+            "options": [
+                "Tikslumas, kruopštumas",
+                "Atsakingumas ir darbštumas",
+                "Abu atsakymai teisingi"
+            ],
+            "correct": [
+                2
+            ]
+        },
+        {
+            "question": "Technologinė operacija – tai:",
+            "image": null,
+            "options": [
+                "Gaminio žymėjimas sutartiniu ženklu arba skaičiumi",
+                "Tam tikri veiksmai, atliekami apdorojant arba gaminant detalę, gaminį",
+                "Dviejų ar daugiau medžiagos sluoksnių sujungimas peltakiu"
+            ],
+            "correct": [
+                1
+            ]
+        },
+        {
+            "question": "Kuriame drabužių kūrimo etape dalyvauja siuvėjas-operatorius?",
+            "image": null,
+            "options": [
+                "Modeliavimo ir konstravimo",
+                "Medžiagų paruošimo ir sukirpimo",
+                "Drabužių siuvimo"
+            ],
+            "correct": [
+                2
+            ]
+        },
+        {
+            "question": "Kieno darbo vieta parodyta paveikslėlyje?",
+            "image": "images\/1.png",
+            "options": [
+                "Siuvėjo-operatoriaus",
+                "Sukirpėjo-konstruktoriaus",
+                "Technologo"
+            ],
+            "correct": [
+                0
+            ]
+        },
+        {
+            "question": "Srovinė siuvinių gamyba – tai:",
+            "image": null,
+            "options": [
+                "Drabužių gamybos būdas, kai technologinės operacijos paskirstomos atlikėjų grupei ir atliekamos per nustatytą laiką",
+                "Drabužiai siuvami pagal individualius užsakymus, matuojant užsakovo figūrą",
+                "Drabužių taisymo ir atnaujinimo paslaugos"
+            ],
+            "correct": [
+                0
+            ]
+        },
+        {
+            "question": "Srovinė drabužių gamyba skirta siūti drabužius:",
+            "image": null,
+            "options": [
+                "Tipinei figūrai",
+                "Netipinei figūrai",
+                "Tipinei ir individualių išmatavimų figūroms"
+            ],
+            "correct": [
+                0
+            ]
+        },
+        {
+            "question": "Įvertinkite asmeninio gebėjimo dirbti komandoje reikšmę:",
+            "image": null,
+            "options": [
+                "Svarbu, nes darbas organizuojamas panašiu principu",
+                "Nelabai svarbu, nes individualiai atliktas darbas neturi įtakos visam procesui",
+                "Nesvarbu"
+            ],
+            "correct": [
+                0
+            ]
+        },
+        {
+            "question": "Kas yra drabužių siuvimas?",
+            "image": null,
+            "options": [
+                "Apdarų, atitinkančių žmogaus kūno formos ypatumus, formavimas",
+                "Masinis drabužių siuvimas ar mezgimas pramoniniu būdu",
+                "Siuvimo pramonės siuvimo dirbinio gamyba iš tarpusavyje susiūtų įvairių medžiagų detalių"
+            ],
+            "correct": [
+                0
+            ]
+        },
+        {
+            "question": "Ką vadiname siuviniu?",
+            "image": null,
+            "options": [
+                "Tai daiktas, kurio gamybos technologinis procesas yra siuvimas",
+                "Tai drabužių gamyba",
+                "Tai buities siūtinis gaminys"
+            ],
+            "correct": [
+                0
+            ]
+        },
+        {
+            "question": "Pagrindinis aprangos gamybos procesas yra:",
+            "image": null,
+            "options": [
+                "Klijavimo metodas, kai detalės jungiamos klijiniu būdu",
+                "Siūlinis aprangos detalių jungimo būdas, kai detalės jungiamos peltakiais, suformuotais iš siuvimo siūlų",
+                "Kai detalės jungiamos presuotiniu būdu"
+            ],
+            "correct": [
+                1
+            ]
+        },
+        {
+            "question": "Drabužių detalių komplektavimas, dubliavimas srovinėje gamyboje atliekamas:",
+            "image": null,
+            "options": [
+                "Siuvimo ceche",
+                "Sukirpimo ceche",
+                "Sandėliavimo ceche"
+            ],
+            "correct": [
+                1
+            ]
+        },
+        {
+            "question": "Palaidinės priskiriamos:",
+            "image": null,
+            "options": [
+                "Juosmeninių drabužių asortimentui",
+                "Petinių drabužių be pamušalo asortimentui",
+                "Petinių drabužių su pamušalu asortimentui"
+            ],
+            "correct": [
+                1
+            ]
+        },
+        {
+            "question": "Kas nurodoma gaminio etiketėje?",
+            "image": null,
+            "options": [
+                "Gaminio dydis, pluošto sudėtis, priežiūros ženklai, brūkšninis kodas, rodantis gamintojo ir prekės kontrolinį kodą",
+                "Gamintojo ir prekės kontrolinis kodas",
+                "Gaminio dydis"
+            ],
+            "correct": [
+                0
+            ]
+        },
+        {
+            "question": "Pavojingi ir kenksmingi veiksniai siuvėjo darbo vietoje yra:",
+            "image": null,
+            "options": [
+                "Drabužių detalės, siuvinių priedai, lekalai",
+                "Netvarkingi darbo įrankiai ir elektros instaliacija, karšti garai ir įkaitusi lyginimo įranga, dulkės, nepakankamas apšvietimas, triukšmas",
+                "Muzika, mobilusis telefonas"
+            ],
+            "correct": [
+                1
+            ]
+        },
+        {
+            "question": "Kas yra darbo režimas?",
+            "image": null,
+            "options": [
+                "Tikslus darbo pradžios ir pabaigos nustatymas",
+                "Tiksliai nustatyta darbo, poilsio, maitinimosi, technologinio proceso tvarka",
+                "Atlyginimas įvairiomis formomis už atliktą darbą"
+            ],
+            "correct": [
+                1
+            ]
+        },
+        {
+            "question": "Kokia įranga naudojama sagoms prisiūti srovinėje gamyboje?",
+            "image": null,
+            "options": [
+                "Universalios siuvimo mašinos",
+                "Specialūs pusautomačiai",
+                "Automatinės mašinos"
+            ],
+            "correct": [
+                1
+            ]
+        },
+        {
+            "question": "Nelaimingas atsitikimas – tai:",
+            "image": null,
+            "options": [
+                "Profesinė liga",
+                "Įvykis darbe, kurio padarinys – darbuotojo trauma",
+                "Konfliktinė situacija darbo vietoje"
+            ],
+            "correct": [
+                1
+            ]
+        },
+        {
+            "question": "Kas yra elgesio taisyklės?",
+            "image": null,
+            "options": [
+                "Pagrindiniai elgesio principai",
+                "Nurodymų rinkinys",
+                "Veiksminga vadovavimo priemonė, kuri padeda sukurti geresnes darbo sąlygas ir tinkamai įgyvendinti bendrus uždavinius"
+            ],
+            "correct": [
+                2
+            ]
+        },
+        {
+            "question": "Kaip skirstomos siuvimo mašinos?",
+            "image": null,
+            "options": [
+                "Specialiosios ir universalios",
+                "Buitinės ir universalios",
+                "Apsiūlėjimo ir tiesaus peltakio"
+            ],
+            "correct": [
+                0
+            ]
+        },
+        {
+            "question": "Universalia siuvimo mašina galima atlikti:",
+            "image": null,
+            "options": [
+                "Daugelį arba keletą technologinių operacijų",
+                "Tik vieną tiksliai apibrėžtą technologinę operaciją",
+                "Abu atsakymai teisingi"
+            ],
+            "correct": [
+                0
+            ]
+        },
+        {
+            "question": "Pagal tai, kiek žmogus valdo siuvimo mašinų, jos skirstomos į:",
+            "image": null,
+            "options": [
+                "Automatines, pusiau automatines",
+                "Neautomatines, pusiau automatines, automatines",
+                "Neautomatines, automatines"
+            ],
+            "correct": [
+                1
+            ]
+        },
+        {
+            "question": "Jei siuvimo mašinos platforma kolonėlės tipo, ji priskiriama:",
+            "image": null,
+            "options": [
+                "Pusiau automatinėms",
+                "Universalioms",
+                "Buitinėms"
+            ],
+            "correct": [
+                0
+            ]
+        },
+        {
+            "question": "Kaip mašinos skirstomos pagal dygsnio tipą?",
+            "image": null,
+            "options": [
+                "Grandininio ir šaudyklinio",
+                "Šaudyklinio ir apsiūlėjimo",
+                "Rankinio ir daigstymo"
+            ],
+            "correct": [
+                0
+            ]
+        },
+        {
+            "question": "Šiuolaikinės siuvimo mašinos, kuriose galima programuoti dalį siuvimo proceso, turi:",
+            "image": null,
+            "options": [
+                "Mikroprocesorinį valdymo skydą",
+                "Didesnį galingumą",
+                "Papildomą įrangą"
+            ],
+            "correct": [
+                0
+            ]
+        },
+        {
+            "question": "Kokiai siuvimo mašinų grupei priskiriama apsiūlėjimo mašina?",
+            "image": null,
+            "options": [
+                "Specialiosioms siuvimo mašinoms",
+                "Universalioms siuvimo mašinoms",
+                "Šaudyklinio dygsnio"
+            ],
+            "correct": [
+                0
+            ]
+        },
+        {
+            "question": "Universalios siuvimo mašinos turi:",
+            "image": null,
+            "options": [
+                "Grandininį dygsnių sudarymo mechanizmą",
+                "Šaudyklinį dygsnių sudarymo mechanizmą",
+                "Kilpinį dygsnių sudarymo mechanizmą"
+            ],
+            "correct": [
+                1
+            ]
+        },
+        {
+            "question": "Siuvinių ir detalių transportavimas didelėje įmonėje atliekamas:",
+            "image": null,
+            "options": [
+                "Mechanine transportavimo priemone – konvejeriu",
+                "Nemechaninėmis transportavimo priemonėmis",
+                "Naudojant gamybinius baldus"
+            ],
+            "correct": [
+                0
+            ]
+        },
+        {
+            "question": "Kam skirti siuvimo srautų vežimėliai?",
+            "image": null,
+            "options": [
+                "Darbuotojo asmeniniams daiktams sudėti",
+                "Papildomoms detalėms sudėti",
+                "Detalėms ir gaminiams transportuoti tarp operacijų"
+            ],
+            "correct": [
+                2
+            ]
+        }
+    ],
+    "file": "testas1.json"
+}

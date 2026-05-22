@@ -1,0 +1,406 @@
+{
+  "title": "Siuvėjo-operatoriaus testas Nr. 2 – Siuvimo mašinos ir mažoji mechanizacija",
+  "timeLimit": 40,
+  "questions": [
+    {
+      "question": "Kaip skirstomos siuvimo mašinos?",
+      "options": [
+        "Specialiosios ir universalios",
+        "Buitinės ir universalios",
+        "Apsiūlėjimo ir tiesaus peltakio"
+      ],
+      "correct": [0]
+    },
+    {
+      "question": "Paveikslėlyje pavaizduotas:",
+      "image": "images/22.png",
+      "options": [
+        "Trijų siūlų apsiūlėjimo peltakys",
+        "dviejų siūlų apsiūlėjimo peltakys",
+        "keturių siūlų apsiūlėjimo peltakys"
+      ],
+      "correct": [0]
+    },
+    {
+      "question": "Paveikslėlyje pavaizduotas mažosios mechanizacijos įtaisas skirtas:",
+      "image": "images/24.png",
+      "options": [
+        "Gaminio kraštui palenkti",
+        "ąselėms siūti",
+        "baltininei siūlei siūti"
+      ],
+      "correct": [1]
+    },
+       {
+      "question": "Kuriame paveikslėlyje pavaizduotas oro garo manekenas",
+      "image": "images/26.png",
+      "options": [
+        "1",
+        "2",
+        "3"
+      ],
+      "correct": [0]
+    },
+    {
+      "question": "Kuriai grupei priklauso mažosios mechanizacijos įtaisų pavyzdžiai?",
+      "image": "images/23.png",
+      "options": [
+        "Kreipikliai, palenkikliai, apsiuvikliai",
+        "palenkikliai, kreipikliai, apsiuvikliai",
+        "palenkikliai, apsiuvikliai, kreipikliai"
+      ],
+      "correct": [1]
+    },
+    {
+      "question": "Kaip statoma adata į adatos laikiklį?",
+      "options": [
+        "Tiesiai iki galo adatos laikiklyje.",
+        "Tiesiai iki galo adatos laikiklyje, trumpuoju grioveliu pasukta į šaudyklės noselę.",
+        "Trumpuoju grioveliu pasukta į šaudyklės noselę.",
+        "Priklausomai nuo mašinos klasės."
+      ],
+      "correct": [3]
+    },
+    {
+      "question": "Kaip skirstomi siuvimo mašinos mechanizmai?",
+      "options": [
+        "Pagrindiniai ir papildomi.",
+        "Šaudykliniai ir grandininiai.",
+        "Specialūs ir universalūs.",
+        "Pagrindiniai, papildomi, reguliavimo."
+      ],
+      "correct": [3]
+    },
+    {
+      "question": "Kokia šaudyklės mechanizmo paskirtis?",
+      "options": [
+        "Perpinti siūlus.",
+        "Paimti siūlą ir perpinti jį su viršutiniu siūlu.",
+        "Talpinti apatinį siūlą ant siūlų ritės.",
+        "Talpinti apatinį siūlą šaudyklėje ir perpinti jį su viršutiniu."
+      ],
+      "correct": [3]
+    },
+    {
+      "question": "Kokius mechanizmus turi šaudyklinio dygsnio mašinos?",
+      "options": [
+        "Adatos, siūlvedžio, šaudyklės, kojelės, audinių paslinkimo.",
+        "Adatos, kilpiklio, šaudyklės, kojelės, audinių paslinkimo.",
+        "Adatos, išspaudiklio, šaudyklės, kojelės, audinių paslinkimo.",
+        "Adatos, šaudyklės, kojelės, audinių paslinkimo."
+      ],
+      "correct": [0]
+    },
+    {
+      "question": "Kurioje iliustracijoje pavaizduotas teisingas siūlų persipinimas",
+      "image": "images/25.png",
+      "options": [
+        "1",
+        "2",
+        "3"
+      ],
+      "correct": [0]
+    },
+    {
+      "question": "Universalia siuvimo mašina galima atlikti:",
+      "options": [
+        "Daugelį arba keletą technologinių operacijų",
+        "Tik vieną tiksliai apibrėžtą technologinę operaciją",
+        "Abu atsakymai teisingi"
+      ],
+      "correct": [0]
+    },
+    {
+      "question": "Pagal tai, kiek žmogus valdo siuvimo mašinų, jos skirstomos į:",
+      "options": [
+        "Automatines, pusiau automatines",
+        "Neautomatines, pusiau automatines, automatines",
+        "Neautomatines, automatines"
+      ],
+      "correct": [1]
+    },
+    {
+      "question": "Jei siuvimo mašinos platforma kolonėlės tipo, ji priskiriama:",
+      "options": [
+        "Pusiau automatinėms",
+        "Universalioms",
+        "Buitinėms"
+      ],
+      "correct": [0]
+    },
+    {
+      "question": "Kaip mašinos skirstomos pagal dygsnio tipą?",
+      "options": [
+        "Grandininio ir šaudyklinio",
+        "Šaudyklinio ir apsiūlėjimo",
+        "Rankinio ir daigstymo"
+      ],
+      "correct": [0]
+    },
+    {
+      "question": "Šiuolaikinės siuvimo mašinos, kuriose galima programuoti dalį siuvimo proceso, turi:",
+      "options": [
+        "Mikroprocesorinį valdymo skydą",
+        "Didesnį galingumą",
+        "Papildomą įrangą"
+      ],
+      "correct": [0]
+    },
+    {
+      "question": "Kokias siuvimo proceso dalis galima programuoti mašinoje su mikroprocesoriniu valdymo skydu? Pažymėkite tris tinkamus atsakymus.",
+      "options": [
+        "Įtvirčio atlikimą",
+        "Nurodyto ilgio peltakiavimą",
+        "Siūlų sukrumą",
+        "Siūlų nupjovimą",
+        "Siūlės plotį"
+      ],
+      "correct": [0, 1, 3]
+    },
+    {
+      "question": "Kokiai siuvimo mašinų grupei priskiriama apsiūlėjimo mašina?",
+      "options": [
+        "Specialiosioms siuvimo mašinoms",
+        "Universalioms siuvimo mašinoms",
+        "Šaudyklinio dygsnio"
+      ],
+      "correct": [0]
+    },
+    {
+      "question": "Universalios siuvimo mašinos turi:",
+      "options": [
+        "Grandininį dygsnių sudarymo mechanizmą",
+        "Šaudyklinį dygsnių sudarymo mechanizmą",
+        "Kilpinį dygsnių sudarymo mechanizmą"
+      ],
+      "correct": [1]
+    },
+    {
+      "question": "Medžiagų prispaudimo kojelė priklauso:",
+      "options": [
+        "Šaudyklės mechanizmui",
+        "Peilio mechanizmui",
+        "Adatos mechanizmui",
+        "Transportavimo mechanizmui"
+      ],
+      "correct": [3]
+    },
+    {
+      "question": "Kokia yra šaudyklės paskirtis?",
+      "options": [
+        "Perstumti audinį",
+        "Perpinti viršutinį ir apatinį siūlą",
+        "Užtraukti sudarytą dygsnį",
+        "Paduoti siūlą adatai"
+      ],
+      "correct": [1]
+    },
+    {
+      "question": "Šaudyklinio tipo dygsnis sudarytas iš:",
+      "options": [
+        "vieno šaudyklės siūlo",
+        "kelių siūlų: dviejų adatos siūlų ir vieno šaudyklės siūlo",
+        "dviejų adatos siūlų",
+        "dviejų siūlų: vieno adatos siūlo ir vieno šaudyklės siūlo"
+      ],
+      "correct": [3]
+    },
+    {
+      "question": "Kokie pagrindiniai veiksniai lemia drėgminio šiluminio apdorojimo kokybę? Pažymėkite keturis tinkamus atsakymus.",
+      "options": [
+        "Drėgmė",
+        "Lygintojo kruopštumas",
+        "Slėgis",
+        "Temperatūra",
+        "Operacijos trukmė",
+        "Medžiagos sudėtis"
+      ],
+      "correct": [0, 2, 3, 4]
+    },
+    {
+      "question": "Kas yra siūlės plotis?",
+      "options": [
+        "Atstumas tarp dviejų peltakių",
+        "Atstumas nuo peltakio iki artimiausio detalės krašto",
+        "Atstumas tarp dviejų adatos taškų",
+        "Atstumas nuo peltakio iki apsiūlėjimo peltakio"
+      ],
+      "correct": [1]
+    },
+    {
+      "question": "Kokiu rūšiu yra uždėtinės siūlės?",
+      "options": [
+        "Vienu uždaru kraštu",
+        "Atvirais kraštais",
+        "Dviem atvirais kraštais",
+        "Be jungiamojo peltakio"
+      ],
+      "correct": [1, 2]
+    },
+    {
+      "question": "Kam skirtos pirmo numerio rankinės adatos?",
+      "options": [
+        "Plonoms, lengvoms medžiagoms siūti",
+        "Storiems, sunkiems medžiagoms, maišams siūti",
+        "Vidutinio storio medžiagoms siūti"
+      ],
+      "correct": [0]
+    },
+    {
+      "question": "Kuris veiksmas yra galutinis, veriant kraštų apsiūlėjimo mašinos siūlus?",
+      "options": [
+        "Lėtai sukant smagratį, viršutinio ir apatinio kilpiklių siūlai atsargiai ištraukiami virš adatos plokštelės ir kartu su adatos siūlais pakišami po prispaudimo kojele",
+        "Uždaromi priekiniai ir šoninis dangteliai",
+        "Lėtai sukant smagratį virš adatos plokštelės ištraukiamas kilpiklio siūlas",
+        "Apatinio kilpiklio siūlas užkabinamas už dviejų kreiptuvų, įterpiamas tarp siūlo įtempiklio reguliuojamų plokštelių"
+      ],
+      "correct": [0]
+    },
+    {
+      "question": "Iš kokių detalių susideda atlenkiamoji apykaklė?",
+      "options": [
+        "Viršutinės ir apatinės apykaklių, įdėklo",
+        "Apykaklės viršaus, priekaklio, įdėklo",
+        "Apatinės apykaklės, stovės, įdėklo",
+        "Vidinės ir išorinės apykaklės dalių, įdėklo"
+      ],
+      "correct": [0]
+    },
+    {
+      "question": "Adata parenkama atsižvelgiant į:",
+      "options": [
+        "Atliekamą operaciją",
+        "Audinio storį ir gamybos būdą",
+        "Dygsnio ilgį",
+        "Siūlo storį"
+      ],
+      "correct": [1]
+    },
+    {
+      "question": "Kokiu tikslu yra tiesiamos klijinės sulaikymo juostelės?",
+      "options": [
+        "Kad padidėtų našumas",
+        "Kad gražiau atrodytų",
+        "Kad būtų storiąu",
+        "Kad neišsitamptytų detalių kirptiniai kraštai siuvimo ir dėvėjimo metu"
+      ],
+      "correct": [3]
+    },
+    {
+      "question": "Spaudės tvirtinamos:",
+      "options": [
+        "Specialiu prietaisu",
+        "Rankine adata ir siūlu",
+        "Tik automatinėmis mašinomis",
+        "Specialiomis siuvimo mašinomis"
+      ],
+      "correct": [0]
+    },
+    {
+      "question": "Sagos siuvimo mašina prisiuvamos sudarant:",
+      "options": [
+        "Vieno siūlo grandininį peltakį",
+        "Dviejų siūlų apsiūlėjimo peltakį",
+        "Dviejų siūlų peltakį",
+        "Vieno siūlo apsiūlėjimo peltakį"
+      ],
+      "correct": [2]
+    },
+    {
+      "question": "Iš kokių detalių susideda atlenkiamoji apykaklė?",
+      "options": [
+        "Viršutinės detalės",
+        "Vidinės detalės",
+        "Atvarto detalės",
+        "Stovės detalės",
+        "Priekaklio detalės",
+        "Įdėklo detalės",
+        "Poapykaklio detalės",
+        "Apatinės detalės"
+      ],
+      "correct": [0, 5, 7]
+    },
+    {
+      "question": "Kaip prakerpama kišenės anga?",
+      "options": [
+        "Prakerpama iš gerosios pusės, pradedant nuo krašto, neįkerpant iki peltakio 1 mm",
+        "Prakerpama tarp 2-jų lygiagrečių peltakių, neįkerpant iki galo po 10 mm",
+        "Prakerpama iš ilginės pusės, pradedant nuo vidurio, iki galo neįkerpant po 10 mm, kerpant įstrižai peltakio galų ir neįkerpant iki peltakio 1 mm",
+        "Prakerpama iš gerosios pusės, neįkerpant iki galo po 10 mm, kerpant įstrižai iki peltakio"
+      ],
+      "correct": [2]
+    },
+    {
+      "question": "Koks turi būti išsiuvamos kilpos ilgis?",
+      "options": [
+        "Pusė sagos skersmens + 1,0 cm",
+        "Sagos skersmuo + 0,8 cm",
+        "Toks, kaip sagos skersmuo",
+        "Sagos skersmuo + 0,2 cm"
+      ],
+      "correct": [0]
+    },
+    {
+      "question": "Kuriomis pusėmis į vidų sudedamos apykaklės detalės jas susiuvant?",
+      "options": [
+        "Blogosiomis",
+        "Išvirkščiomis",
+        "Gerosiomis",
+        "Pastandintomis"
+      ],
+      "correct": [2]
+    },
+    {
+      "question": "Kaip elgtis veriant siūlą į adatą arba keičiant adatą?",
+      "options": [
+        "Veiksmus atlikti tik įrenginį išjungus ir jam galutinai sustojus",
+        "Atsargiai ir tinkamai įverti arba pakeisti",
+        "Kviesti mechaniką",
+        "Ištraukti gaubtelį su ritele"
+      ],
+      "correct": [0]
+    },
+    {
+      "question": "Į kurią pusę užlyginami sijonų, kelnių įsiuvai?",
+      "options": [
+        "Priekiniai – į šoninius kraštus, užpakaliniai – į vidurį",
+        "Į šoninius kraštus",
+        "Į užpakalinių ir priekinių detalių vidurį",
+        "Į kirptinių kraštų pusę"
+      ],
+      "correct": [2]
+    },
+    {
+      "question": "Kokius veiksmus atliekant mašiną būtina išjungti? Pažymėkite tris tinkamus atsakymus.",
+      "options": [
+        "Reguliujant dygsnį",
+        "Veriant siūlus į adatas",
+        "Keičiant adatą",
+        "Siuvant gaminį",
+        "Kviečiant mechaniką"
+      ],
+      "correct": [1, 2, 4]
+    },
+    {
+      "question": "Kur dedamos nulūžusios, sulinkusios ar atšipusios adatos?",
+      "options": [
+        "Įsmeigiamos į adatinę",
+        "Surenkamos į atskirą dėžutę",
+        "Išmetamos į bendrą šiukšlių dėžę",
+        "Atiduodamos mechanikui"
+      ],
+      "correct": [1]
+    },
+    {
+      "question": "Kokia yra peilio mechanizmo paskirtis kraštų apsiūlėjimo mašinose? Pažymėkite du tinkamus atsakymus.",
+      "options": [
+        "Siūlui nupjauti",
+        "Sluoksniams sulyginti",
+        "Siūlams po siuvimo nukirpti",
+        "Siūlės pločiui nustatyti",
+        "Medžiagos kraštui prieš apsiūlėjimą apkirpti"
+      ],
+      "correct": [2, 4]
+    }
+  ]
+}

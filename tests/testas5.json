@@ -1,0 +1,377 @@
+{
+  "title": "Siuvėjo-operatoriaus testas Nr. 5 – Furnitūra, apdaila, saugumas ir baigiamieji darbai",
+  "timeLimit": 40,
+  "questions": [
+    {
+      "question": "Furnitūra – tai:",
+      "options": [
+        "Drabužių gamyboje naudojami įvairūs užsegimai, atliekantys užsegimo ir puošybos funkcijas",
+        "Drabužių puošybiniai elementai",
+        "Drabužių konstrukciniai elementai"
+      ],
+      "correct": [0]
+    },
+    {
+      "question": "Pagal paskirtį sagos skirstomos į:",
+      "options": [
+        "Paltines ir suknelines",
+        "Paltines, suknelines, kostiumines, baltinines, uniformines, firmines",
+        "Moteriškas, vyriškas"
+      ],
+      "correct": [1]
+    },
+    {
+      "question": "Pasirinkite tinkamą užtrauktuko apibūdinimą:",
+      "options": [
+        "Užsegimas, sudarytas iš dviejų juostelių su dantukais ir traukiklio",
+        "Užsegimas, kurį sudaro dvi kibių paviršių juostelės",
+        "Užsegimas iš dviejų dalių, prisiuvamas arba įpresuojamas į drabužį"
+      ],
+      "correct": [0]
+    },
+    {
+      "question": "Furnitūra drabužiui parenkama pagal:",
+      "options": [
+        "Drabužio modelyje numatytus apdailos priedus",
+        "Drabužio spalvą",
+        "Drabužio konstrukciją"
+      ],
+      "correct": [0]
+    },
+    {
+      "question": "Sagos gali būti:",
+      "options": [
+        "Su dviem skylutėmis",
+        "Su ąsele",
+        "Su dviem, su keturiomis skylutėmis arba ąsele antroje sagos pusėje"
+      ],
+      "correct": [2]
+    },
+    {
+      "question": "Iš kokių medžiagų gaminamos sagos?",
+      "options": [
+        "Plastikinės, medinės, metalinės, raginės, aptrauktos tekstile, perlamutrinės",
+        "Tik plastikinės ir metalinės",
+        "Tik medinės ir raginės"
+      ],
+      "correct": [0]
+    },
+    {
+      "question": "Kokius užtrauktukus naudojama siuvant striukes?",
+      "options": [
+        "Plastikiniai smulkiais dantukais",
+        "Įvairaus ilgio pertraukiami (atskiriamieji) užtrauktukai",
+        "Paslėptieji"
+      ],
+      "correct": [1]
+    },
+    {
+      "question": "Kas yra velkro juostelės?",
+      "options": [
+        "Dvi kibių paviršių juostelės, siuvamos prie užsegamų paviršių",
+        "Dviejų dalių juostelės, prisiuvamos ar įpresuojamos į drabužį",
+        "Užsegimas, sudarytas iš dviejų juostelių su danteliais ir traukiklio"
+      ],
+      "correct": [0]
+    },
+    {
+      "question": "Sagos gali būti tvirtinamos:",
+      "options": [
+        "Rankiniu būdu",
+        "Pusautomačiais",
+        "Abu atsakymai teisingi"
+      ],
+      "correct": [2]
+    },
+{
+      "question": "Pagrindiniai drabužių gamybos procesai yra:",
+      "options": [
+        "Modeliavimas, konstravimas, medžiagų paruošimas ir sukirpimas, drabužių siuvimas ir baigiamoji apdaila",
+        "medžiagų paruošimas ir sukirpimas, drabužių siuvimas ir baigiamoji apdaila",
+        "modeliavimas, konstravimas, drabužių siuvimas ir baigiamoji apdaila"
+      ],
+      "correct": [0]
+    },
+    {
+      "question": "Mikroprocesorinio sagų prisiuvimo pusautomačio dalys yra:",
+      "options": [
+        "Siuvimo mašina, automatinis sagų tiektuvas, skaitmeninis valdymo blokas, stalas, nuėmimo stalas, transportavimo įtaisas",
+        "Siuvimo mašina, stalas, nuėmimo stalas, transportavimo įtaisas",
+        "Automatinis sagų tiektuvas, skaitmeninis valdymo blokas, stalas, transportavimo įtaisas"
+      ],
+      "correct": [0]
+    },
+ {
+      "question": "Drabužių siuvimo procesas – tai:",
+      "options": [
+        "Detalių sukirpimas, atitinkamų technologinių elementų apdorojimas, sujungimas",
+        "atitinkamų technologinių elementų apdorojimas, sujungimas ir baigiamoji apdaila;",
+        "konstravimas, atitinkamų technologinių elementų apdorojimas ir baigiamoji apdaila"
+      ],
+      "correct": [1]
+    },
+ {
+      "question": "Kas yra drabužio technologinis elementas?",
+      "options": [
+        "Visiškai pasiūtas drabužis",
+        "drabužio detalės apdorojimas ar atskirų detalių sujungimas",
+        "drabužio detalių sujungimas"
+      ],
+      "correct": [1]
+    },
+{
+      "question": "Kuri uždėtinės kišenės apdorojimo seka tinkama?",
+      "options": [
+        "Viršutinio krašto apdorojimas, apatinio krašto apdorojimas, šoninių kraštų apdorojimas",
+        "šoninių kraštų apdorojimas, viršutinio krašto apdorojimas, apatinio krašto apdorojimas",
+        "viršutinio krašto apdorojimas, apatinio krašto apdorojimas."
+      ],
+      "correct": [0]
+    },
+
+{
+      "question": "Į kokias grupes skirstomos mašininės siūlės?",
+      "options": [
+        "Jungiamosios, kraštinės, apdailos",
+        "Susiūtinės, apsiūtinės, reljefinės",
+        "Palenkiamosios, apvadinės, apdailos",
+        "Nė vienas variantas"
+      ],
+      "correct": [0]
+    },
+    {
+      "question": "Kokia jungiamųjų siūlių paskirtis?",
+      "options": [
+        "Naudojamos drabužių detalių kraštams apdoroti",
+        "Skirtos drabužių apdailai bei padeda sukurti konstrukcines linijas",
+        "Skirtos drabužių detalėms sujungti",
+        "Nė vienas variantas"
+      ],
+      "correct": [2]
+    },
+    {
+      "question": "Termino „prisiūti“ apibūdinimas:",
+      "options": [
+        "Sujungti susiūtine siūle kelias beveik vienodo dydžio detales arba detalių kraštus",
+        "Prijungti mažas detales prie didelių",
+        "Sujungti dvi detales pagal išlenktas arba įlenktas linijas",
+        "Nė vienas variantas"
+      ],
+      "correct": [1]
+    },
+    {
+      "question": "Termino „išpeltakiuoti“ apibūdinimas:",
+      "options": [
+        "Mašininiu peltakiu sutvirtinti užlaidą siūlei ar palenktam kraštui",
+        "Apsiūti gaminio kirptinius kraštus, apsaugant juos nuo irimo",
+        "Sujungti detalių kraštus, kurie vėliau bus išversti, o siūlių kraštai atsiras viduryje",
+        "Nė vienas variantas"
+      ],
+      "correct": [0]
+    },
+    {
+      "question": "Dvigubos siūlės siuvimo taisyklės:",
+      "options": [
+        "Dvi siuvinio detalės sudedamos gerosiomis pusėmis į vidų ir susiuvamos reikiamu atstumu nuo kraštų. Siūlės plotis priklauso nuo audinio savybių ir siūlės paskirties",
+        "Dvi siuvinio detalės sudedamos išvirkščiosiomis pusėmis į vidų ir susiuvamos 3–4 mm pločio siūle. Užlaidos kraštai palyginami, siūlė išverčiama į išvirkščiąją pusę ir dar kartą nupeltakiuojama 5–7 mm pločio siūle",
+        "detalių kraštai užkeičiami vienas už kito 6–10 mm ir susiuvami tiesiuoju (ar zigzaginiu) peltakiu per užkeitimo vidurį",
+        "Nė vienas variantas"
+      ],
+      "correct": [1]
+    },
+    {
+      "question": "Kokia siūlė siuvama taip: „Detalės kirptinis kraštas pirmiausia atsiūlėjamas, o po to palenkiamas į išvirkščiąją pusę modelyje numatytu atstumu ir peltakiuojamas per atsiūlėtosios siūlės vidurį“?",
+      "options": [
+        "Palenkiamoji siūlė uždaru kraštu",
+        "Palenkiamoji siūlė atviru kraštu",
+        "Apvadinė siūlė atviru kraštu",
+        "Nė vienas variantas"
+      ],
+      "correct": [1]
+    },
+    {
+      "question": "Sagos siuvimo mašinomis prisiuvamos sudarant:",
+      "options": [
+        "Vieno siūlo grandininį peltakį",
+        "Vieno siūlo apsiūlėjimo peltakį",
+        "Dviejų siūlų peltakį",
+        "Dviejų siūlų apsiūlėjimo peltakį"
+      ],
+      "correct": [2]
+    },
+
+    {
+      "question": "Kilpos skirstomos į:",
+      "options": [
+        "Baltinines ir figūrines",
+        "Apvalias ir tiesias",
+        "Skiriasi tik dydžiu"
+      ],
+      "correct": [0]
+    },
+    {
+      "question": "Baltininės ir figūrinės kilpos išsiuvamos:",
+      "options": [
+        "Skirtingomis mašinomis",
+        "Tos pačios mašinos skirtingais režimais",
+        "Tik rankiniu būdu"
+      ],
+      "correct": [0]
+    },
+    {
+      "question": "Figūrinės kilpos naudojamos:",
+      "options": [
+        "Baltiniuose ir patalynės gaminiuose, jos yra stačiakampio formos",
+        "Viršutiniuose drabužiuose ir viename gale turi apvalią galvutę",
+        "Proginiuose drabužiuose"
+      ],
+      "correct": [1]
+    },
+
+    {
+      "question": "Aplikacijos apdorotais kraštais siuvamos:",
+      "options": [
+        "Uždėtine siūle",
+        "Susiūtine siūle",
+        "Kraštuotine zigzagine siūle"
+      ],
+      "correct": [0]
+    },
+    {
+      "question": "Tekstilės gaminio priežiūros etiketėje nurodomi:",
+      "options": [
+        "Gaminio priežiūros simboliai",
+        "Drabužio dydis",
+        "Pagaminimo data"
+      ],
+      "correct": [0]
+    },
+    {
+      "question": "Akutės tvirtinamos:",
+      "options": [
+        "Specialiu įtaisu rankiniu būdu",
+        "Specialiomis mašinomis",
+        "Abu atsakymai teisingi"
+      ],
+      "correct": [2]
+    },
+    {
+      "question": "Smulkiosios gaminio apdailos tvirtinimas priklauso nuo:",
+      "options": [
+        "Modelio",
+        "Gaminio paskirties",
+        "Abu atsakymai teisingi"
+      ],
+      "correct": [2]
+    },
+    {
+      "question": "Dirbti su siuvimo įrengimais negalima, jei:",
+      "options": [
+        "Nepakankamas apšvietimas",
+        "Neišklausyta saugumo instrukcija",
+        "Siuvimo įgūdžiai nepakankami"
+      ],
+      "correct": [1]
+    },
+    {
+      "question": "Prieš pradedant dirbti siuvimo mašina būtina:",
+      "options": [
+        "Patikrinti, ar tvarkinga darbo vieta, siuvimo mašina",
+        "Įjungti siuvimo mašiną",
+        "Papietauti"
+      ],
+      "correct": [0]
+    },
+    {
+      "question": "Norint pakeisti siuvimo mašinos adatą, pirmiausia reikia:",
+      "options": [
+        "Kviesti mechaniką",
+        "Išjungti siuvimo mašiną",
+        "Ištraukti lūžusią adatą"
+      ],
+      "correct": [1]
+    },
+    {
+      "question": "Kas gali atsitikti, jei netaisyklingai laikysite rankas?",
+      "options": [
+        "Galite adata persidurti pirštą",
+        "Galite nekokybiškai siūti siūles",
+        "Visi atsakymai teisingi",
+        "Galite jausti didesnį nuovargį"
+      ],
+      "correct": [2]
+    },
+    {
+      "question": "Kas kiek laiko reikia išklausyti darbo saugos instruktažą?",
+      "options": [
+        "Kartą per ketvirtį",
+        "Užtenka vieno karto",
+        "Kartą per trejus metus"
+      ],
+      "correct": [0]
+    },
+    {
+      "question": "Dirbant skirtingais siuvimo įrenginiais:",
+      "options": [
+        "Būtina išklausyti papildomus saugumo instruktažus",
+        "Užtenka bendrų saugumo instruktažų",
+        "Užtenka tik būti susipažinus su įrenginių eksploatacijos taisyklėmis"
+      ],
+      "correct": [0]
+    },
+    {
+      "question": "Iš kurios pusės turi būti apšviesta darbo vieta?",
+      "options": [
+        "Iš kairės ar priekio",
+        "Iš dešinės",
+        "Nesvarbu"
+      ],
+      "correct": [0]
+    },
+    {
+      "question": "Atstumas tarp darbuotojo ir siuvimo mašinos turi būti:",
+      "options": [
+        "200–300 mm",
+        "100–150 mm",
+        "500 mm"
+      ],
+      "correct": [1]
+    },
+    {
+      "question": "Atstumas tarp siuvinio ir darbuotojo akių turi būti:",
+      "options": [
+        "300–350 mm",
+        "500 mm",
+        "100–200 mm"
+      ],
+      "correct": [0]
+    },
+    {
+      "question": "Kodėl darbo vietoje stalo ir kėdės aukštis turi būti reguliuojamas?",
+      "options": [
+        "Kad darbo vieta atitiktų higienos normas ir fizinius darbuotojo poreikius",
+        "Darbo našumui padidinti",
+        "Kad darbo vieta būtų standartinė"
+      ],
+      "correct": [0]
+    },
+    {
+      "question": "Siuvimo mašiną būtina išjungti atliekant šiuos veiksmus:",
+      "options": [
+        "Keičiant adatą, reguliuojant dygsnį, veriant siūlus į adatas",
+        "Pietų pertraukos metu ar trumpam paliekant darbo vietą",
+        "Abu atsakymai teisingi"
+      ],
+      "correct": [2]
+    },
+    {
+      "question": "Baigus darbą apsiūlėjimo mašina būtina:",
+      "options": [
+        "Išjungti mašiną ir pašalinti iš mechanizmų siūlus bei medžiagų atliekas",
+        "Išjungti mašiną",
+        "Pranešti mechanikui"
+      ],
+      "correct": [0]
+    }
+  ]
+}

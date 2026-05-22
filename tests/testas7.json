@@ -1,0 +1,307 @@
+{
+  "title": "Siuvėjo-operatoriaus testas Nr. 7 – Siūlės, kišenės, pynimai ir apdailos elementai",
+  "timeLimit": 30,
+  "questions": [
+    {
+      "question": "Kur dedamos nulūžusios, sulinkusios ar atšipusios adatos?",
+      "options": [
+        "Įsmeigiamos į adatinę",
+        "Surenkamos į atskirą dėžutę",
+        "Išmetamos į bendrą šiukšlių dėžę",
+        "Atiduodamos mechanikui"
+      ],
+      "correct": [1]
+    },
+    
+    {
+      "question": "Kuri kraštų apsiūlėjimo mašinos siūlų įvėrimo seka yra tinkama?",
+      "options": [
+        "Viršutinio kilpiklio siūlas, adatos siūlas, apatinio kilpiklio siūlas",
+        "Adatos ar kelių adatų siūlai, viršutinio kilpiklio siūlas, apatinio kilpiklio siūlas",
+        "Apatinio kilpiklio siūlas, viršutinio kilpiklio siūlas, adatos ar kelių adatų siūlai",
+        "Adatos ar kelių adatų siūlai, viršutinio kilpiklio siūlas"
+      ],
+      "correct": [1]
+    },
+       {
+      "question": "Kokie pagrindiniai veiksniai lemia drėgminio šiluminio apdorojimo kokybę?",
+      "options": [
+        "Drėgmė",
+        "Lygintojo kruopštumas",
+        "Slėgis",
+        "Temperatūra",
+        "Operacijos trukmė",
+        "Medžiagos sudėtis"
+      ],
+      "correct": [0, 2, 3, 4]
+    },
+    {
+      "question": "Šaudyklinio tipo dygsnis sudarytas iš:",
+      "options": [
+        "vieno šaudyklės siūlo",
+        "kelių siūlų: dviejų adatos siūlų ir vieno šaudyklės siūlo",
+        "dviejų adatos siūlų",
+        "dviejų siūlų: vieno adatos siūlo ir vieno šaudyklės siūlo"
+      ],
+      "correct": [3]
+    },
+    {
+      "question": "Kokie yra pluošto higroskopiškumo savybės bruožai?",
+      "options": [
+        "Atsparus įvairių tirpiklių poveikiui",
+        "Pailgėja dėl tempimo jėgos",
+        "Sugeria drėgmę iš aplinkos",
+        "Išgarina drėgmę į aplinką"
+      ],
+      "correct": [2, 3]
+    },
+    {
+      "question": "Kas yra siūlės plotis?",
+      "options": [
+        "Atstumas tarp dviejų peltakių",
+        "Atstumas nuo peltakio iki artimiausio detalės krašto",
+        "Atstumas tarp dviejų adatos taškų",
+        "Atstumas nuo peltakio iki apsiūlėjimo peltakio"
+      ],
+      "correct": [1]
+    },
+    {
+      "question": "Kokiu rūšiu yra uždėtinės siūlės?",
+      "options": [
+        "Vienu uždaru kraštu",
+        "Atvirais kraštais",
+        "Dviem atvirais kraštais",
+        "Be jungiamojo peltakio"
+      ],
+      "correct": [0, 1]
+    },
+    {
+      "question": "Kam skirtos pirmo numerio rankinės adatos?",
+      "options": [
+        "Plonoms, lengvoms medžiagoms siūti",
+        "Storiems, sunkioms medžiagoms, maišams siūti",
+        "Vidutinio storio medžiagoms siūti"
+      ],
+      "correct": [0]
+    },
+    {
+      "question": "Kuris veiksmas yra galutinis, veriant kraštų apsiūlėjimo mašinos siūlus?",
+      "options": [
+        "Lėtai sukant smagratį, viršutinio ir apatinio kilpiklių siūlai atsargiai ištraukiami virš adatos plokštelės ir kartu su adatos siūlais pakišami po prispaudimo kojele",
+        "Uždaromi priekiniai ir šoninis dangteliai",
+        "Lėtai sukant smagratį virš adatos plokštelės ištraukiamas kilpiklio siūlas",
+        "Apatinio kilpiklio siūlas užkabinamas už dviejų kreiptuvų, įterpiamas tarp siūlo įtempiklio reguliuojamų plokštelių"
+      ],
+      "correct": [0]
+    },
+    {
+      "question": "Kas yra rankiniai darbai?",
+      "options": [
+        "Įvairūs žymėjimai",
+        "Detalių ir gaminių išvertimas į kitą pusę, valymas",
+        "Darbai, atliekami lygintuvais ir presais",
+        "Darbo vietos sutvarkymas"
+      ],
+      "correct": [0, 2]
+    },
+    {
+      "question": "Iš kokių detalių susideda atlenkiamoji apykaklė?",
+      "options": [
+        "Viršutinės ir apatinės apykaklių, įdėklo",
+        "Apykaklės viršaus, priekaklio, įdėklo",
+        "Apatinės apykaklės, stovės, įdėklo",
+        "Vidinės ir išorinės apykaklės dalių, įdėklo"
+      ],
+      "correct": [0]
+    },
+    {
+      "question": "Adata parenkama atsižvelgiant į:",
+      "options": [
+        "Atliekamą operaciją",
+        "Audinio storį ir gamybos būdą",
+        "Dygsnio ilgį",
+        "Siūlo storį"
+      ],
+      "correct": [1]
+    },
+    {
+      "question": "Kokiu tikslu yra tiesiamos klijinės sulaikymo juostelės?",
+      "options": [
+        "Kad padidėtų našumas",
+        "Kad gražiau atrodytų",
+        "Kad būtų storiąu",
+        "Kad neišsitamptytų detalių kirptiniai kraštai siuvimo ir dėvėjimo metu"
+      ],
+      "correct": [3]
+    },
+    {
+      "question": "Spraudės tvirtinamos:",
+      "options": [
+        "Specialiu prietaisu",
+        "Rankine adata ir siūlu",
+        "Tik automatinėmis mašinomis",
+        "Specialiomis siuvimo mašinomis"
+      ],
+      "correct": [0]
+    },
+    {
+      "question": "Sagos siuvimo mašina prisiuvamos sudarant:",
+      "options": [
+        "Vieno siūlo grandininį peltakį",
+        "Dviejų siūlų apsiūlėjimo peltakį",
+        "Dviejų siūlų peltakį",
+        "Vieno siūlo apsiūlėjimo peltakį"
+      ],
+      "correct": [2]
+    },
+    {
+      "question": "Iš kokių detalių susideda atlenkiamoji apykaklė?",
+      "options": [
+        "Viršutinės detalės",
+        "Vidinės detalės",
+        "Atvarto detalės",
+        "Stovės detalės",
+        "Priekaklio detalės",
+        "Įdėklo detalės",
+        "Poapykaklio detalės",
+        "Apatinės detalės"
+      ],
+      "correct": [0, 5, 7]
+    },
+    {
+      "question": "Kaip prakerpama kišenės anga?",
+      "options": [
+        "Prakerpama iš gerosios pusės, pradedant nuo krašto, neįkerpant iki peltakio 1 mm",
+        "Prakerpama tarp 2-jų lygiagrečių peltakių, neįkerpant iki galo po 10 mm",
+        "Prakerpama iš ilginės pusės, pradedant nuo vidurio, iki galo neįkerpant po 10 mm, kerpant įstrižai peltakio galų ir neįkerpant iki peltakio 1 mm",
+        "Prakerpama iš gerosios pusės, neįkerpant iki galo po 10 mm, kerpant įstrižai iki peltakio"
+      ],
+      "correct": [2]
+    },
+    {
+      "question": "Koks turi būti išsiuvamos kilpos ilgis?",
+      "options": [
+        "Sagos skersmuo + 1,0 cm",
+        "Sagos skersmuo + 0,8 cm",
+        "Toks, kaip sagos skersmuo",
+        "Sagos skersmuo + 0,2 cm"
+      ],
+      "correct": [0]
+    },
+    {
+      "question": "Kuriomis pusėmis į vidų sudedamos apykaklės detalės jas susiuvant?",
+      "options": [
+        "Blogosiomis",
+        "Išvirkščiomis",
+        "Gerosiomis",
+        "Pastandintomis"
+      ],
+      "correct": [2]
+    },
+    {
+      "question": "Kaip elgtis veriant siūlą į adatą arba keičiant adatą?",
+      "options": [
+        "Veiksmus atlikti tik įrenginį išjungus ir jam galutinai sustojus",
+        "Atsargiai ir tinkamai įverti arba pakeisti",
+        "Kviesti mechaniką",
+        "Ištraukti gaubtelį su ritele"
+      ],
+      "correct": [0]
+    },
+    {
+      "question": "Į kurią pusę užlyginami sijonų, kelnių įsiuvai?",
+      "options": [
+        "Priekiniai – į šoninius kraštus, užpakaliniai – į vidurį",
+        "Į šoninius kraštus",
+        "Į užpakalinių ir priekinių detalių vidurį",
+        "Į kirptinių kraštų pusę"
+      ],
+      "correct": [2]
+    },
+    {
+      "question": "Kokius veiksmus atliekant mašiną būtina išjungti? Pažymėkite tris tinkamus atsakymus.",
+      "options": [
+        "Reguliujant dygsnį",
+        "Veriant siūlus į adatas",
+        "Keičiant adatą",
+        "Siuvant gaminį",
+        "Kviečiant mechaniką"
+      ],
+      "correct": [1, 2, 4]
+    },
+
+    {
+      "question": "Nurodykite, kuriame iš paveikslėlių yra pavaizduotas drobinių pynimas.",
+      "image": "images/14.png",
+      "options": ["A", "B", "C", "D"],
+      "correct": [2]
+    },
+    {
+      "question": "Kokia siūlė yra prisiūta piešinyje pavaizduota papetė?",
+      "image": "images/19.png",
+      "options": [
+        "Apsiūtine su atviru kraštu",
+        "Susiūtine su atviru kraštu",
+        "Apvadinė su dviem atvirais kraštais",
+        "Uždėtinė su palenktu kraštu"
+      ],
+      "correct": [3]
+    },
+    {
+      "question": "Kokios siūlės siuvimo eiga yra pavaizduota iliustracijoje?",
+      "image": "images/15.png",
+      "options": [
+        "Dvigubos",
+        "Kraštavimo",
+        "Palenkiamosios uždaru kraštu",
+        "Apvadinės"
+      ],
+      "correct": [0]
+    },
+    {
+      "question": "Kokia kišenė yra pavaizduota šioje schemoje?",
+      "image": "images/20.png",
+      "options": [
+        "Prakirptinė kišenė su priesiuvu",
+        "Prakirptinė kišenė su antkišeniu",
+        "Kišenė detalių sandūroje",
+        "Prakirptinė kišenė su dviem apsiuvais (rėmeliu)"
+      ],
+      "correct": [1]
+    },
+    {
+      "question": "Kurioje iliustracijoje yra pavaizduotas 5 siūlų siuvimo ir apmėtymo peltakys?",
+      "image": "images/16.png",
+      "options": ["1", "2", "3"],
+      "correct": [1]
+    },
+    {
+      "question": "Kokia kišenė yra pavaizduota šioje schemoje?",
+      "image": "images/18.png",
+      "options": [
+        "Prakirptinė kišenė su dviem apsiuvais",
+        "Kišenė detalių sandūroje",
+        "Prakirptinė kišenė su priesiuvu",
+        "Prakirptinė kišenė su antkišeniu"
+      ],
+      "correct": [0]
+    },
+    {
+      "question": "Koks užtrauktuko prisiuvimo būdas yra pavaizduotas iliustracijoje?",
+      "image": "images/21.png",
+      "options": [
+        "Užsegimo užtrauktuku siuvimas siūlėje, pastarajį visiškai uždengiant",
+        "Užsegimo užtrauktuku siuvimas uždėtine siūle asimetriškai siūlės atžvilgiu",
+        "Užsegimo užtrauktuku siuvimas uždėtine siūle simetriškai siūlės atžvilgiu",
+        "Užtrauktuko prisiuvimas sudurtine siūle"
+      ],
+      "correct": [0]
+    },
+    {
+      "question": "Kuri siūlė pateiktoje iliustracijoje yra jungiamoji?",
+      "image": "images/17.png",
+      "options": ["A", "B", "C", "D"],
+      "correct": [0]
+    }
+  ]
+}

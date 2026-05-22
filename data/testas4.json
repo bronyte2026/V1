@@ -1,0 +1,282 @@
+{
+  "title": "Siuvėjo-operatoriaus testas Nr. 4 – Drabužių detalės ir technologiniai elementai",
+  "timeLimit": 30,
+  "questions": [
+    {
+      "question": "Drabužių detalės pagal medžiagą, padėtį drabužyje ir paskirtį skirstomos į:",
+      "options": [
+        "Viršaus ir įdėklines",
+        "Viršaus, pamušalo, įdėklines",
+        "Viršaus, pamušalo"
+      ],
+      "correct": [1]
+    },
+    {
+      "question": "Įdėklinių detalių paskirtis:",
+      "options": [
+        "Suteikti norimą formą, apsaugoti nuo ištampymo",
+        "Suteikti norimą formą, apsaugoti nuo ištampymo, pagerinti šilumines savybes",
+        "Suteikti norimą formą"
+      ],
+      "correct": [1]
+    },
+    {
+      "question": "Pamušalinių detalių paskirtis:",
+      "options": [
+        "Naudojamos, kad susidarytų kuo mažesnė trintis tarp drabužių sluoksnių",
+        "Naudojamos dėl estetinės drabužio išvaizdos, šiluminėms savybėms pagerinti",
+        "Abu atsakymai teisingi"
+      ],
+      "correct": [2]
+    },
+    {
+      "question": "Nuo ko priklauso detalių kiekis, medžiaga ir forma drabužyje?",
+      "options": [
+        "Nuo drabužio paskirties",
+        "Nuo drabužio paskirties, modelio konstrukcijos",
+        "Nuo drabužio sudėtingumo"
+      ],
+      "correct": [1]
+    },
+    {
+      "question": "Detalės pagal konstrukcinį suskaidymą, atsižvelgiant į žmogaus kūno atraminį paviršių, skirstomos į:",
+      "options": [
+        "Viršaus ir pamušalo",
+        "Viršaus, pamušalo, įdėklines",
+        "Petinių drabužių, juosmeninių drabužių"
+      ],
+      "correct": [2]
+    },
+    {
+      "question": "Išvardykite pagrindines petinių drabužių detales:",
+      "options": [
+        "Priekiai, nugara, pokraščiai, viršutinė ir apatinė apykaklė, rankovės",
+        "Priekiai, užpakalinės detalės, juosmuo",
+        "Priekiai, užpakalinės detalės, juosmuo, rankogaliai"
+      ],
+      "correct": [0]
+    },
+    {
+      "question": "Išvardykite pagrindines kelnių detales:",
+      "options": [
+        "Priekiai, užpakalinės detalės, juosmuo",
+        "Priekiai, užpakalinės detalės, juosmuo, kišenės maišeliai",
+        "Priekiai, užpakalinės detalės, žingsnio siūlė, juosmuo"
+      ],
+      "correct": [0]
+    },
+    {
+      "question": "Išvardykite pagrindines sijonų detales:",
+      "options": [
+        "Priekiai, užpakalinės detalės, juosmuo",
+        "Priekiai, užpakalinės detalės, juosmuo, skeltukas",
+        "Priekiai, užpakalinės detalės, juosmuo, kišenės"
+      ],
+      "correct": [0]
+    },
+    {
+      "question": "Nuo ko priklauso kirptinių detalių kraštų pavadinimai?",
+      "options": [
+        "Nuo drabužio padėties ant žmogaus figūros",
+        "Nuo jų padėties drabužyje ir drabužio padėties ant žmogaus figūros",
+        "Nuo jų padėties drabužyje"
+      ],
+      "correct": [1]
+    },
+    {
+      "question": "Kokia eilės tvarka apdorojamos uždėtinės kišenės?",
+      "options": [
+        "Viršutinių kraštų apdorojimas, šoninių ir apatinių kraštų apdorojimas, kišenių prisiuvimas",
+        "Šoninių ir apatinių kraštų apdorojimas, viršutinių kraštų apdorojimas, kišenių prisiuvimas",
+        "Kišenių prisiuvimas, viršutinių kraštų apdorojimas, šoninių ir apatinių kraštų apdorojimas"
+      ],
+      "correct": [0]
+    },
+    {
+      "question": "Koks kišenės viršaus apdorojimo būdas pavaizduotas paveikslėlyje?",
+      "image": "images/8.png",
+      "options": [
+        "Su palenkimo užlaida",
+        "Su apsiuvu",
+        "Su priesiuvu"
+      ],
+      "correct": [1]
+    },
+    {
+      "question": "Kokia siūle uždėtinės kišenės prijungiamos prie gaminio?",
+      "options": [
+        "Apvadine",
+        "Uždėtine",
+        "Dviguba"
+      ],
+      "correct": [1]
+    },
+    {
+      "question": "Kaip prisiuvama uždėtinė kišenė?",
+      "options": [
+        "Kišenė prisiuvama iš gerosios pusės modelyje numatytu atstumu nuo jos apdorotų kraštų",
+        "Kišenė prisiuvama iš blogosios pusės modelyje numatytu atstumu nuo jos apdorotų kraštų",
+        "Kišenė prisiuvama iš gerosios pusės 1–2 mm atstumu nuo jos apdorotų kraštų"
+      ],
+      "correct": [0]
+    },
+    {
+      "question": "Kokios detalės reikalingos šiai kišenei?",
+      "image": "images/9.png",
+      "options": [
+        "A – priekinės detalės dalis, B – maišelio viršutinė ir apatinė detalės, C – priesiuvas, D – apsiuvas",
+        "A – priekinės detalės dalis, B – maišelio viršutinė ir apatinė detalės, C – šonelis-įkišenis, D – sulaikymo juostelė",
+        "A – priekinės detalės dalis, B – maišelio viršutinė ir apatinė detalės, C – pajuosmenė, D – priesiuvas"
+      ],
+      "correct": [1]
+    },
+    {
+      "question": "Kokia kišenė pavaizduota paveikslėlyje?",
+      "image": "images/10.png",
+      "options": [
+        "Įleistinė kišenė su rėmeliu",
+        "Įleistinė kišenė su priesiuvu",
+        "Kišenė siūlėje"
+      ],
+      "correct": [0]
+    },
+    {
+      "question": "Koks užtrauktuko prisiuvimo būdas pavaizduotas paveikslėlyje?",
+      "image": "images/11.png",
+      "options": [
+        "Užsegimo užtrauktuku siuvimas siūlėje, pastarąjį visiškai uždengiant",
+        "Užsegimo užtrauktuku siuvimas uždėtine siūle asimetriškai siūlės atžvilgiu",
+        "Užsegimo užtrauktuku siuvimas uždėtine siūle simetriškai siūlės atžvilgiu"
+      ],
+      "correct": [0]
+    },
+    {
+      "question": "Koks yra sijono juosmens prisiuvimo siūlės plotis?",
+      "options": [
+        "3–5 mm",
+        "7–10 mm",
+        "15 mm"
+      ],
+      "correct": [1]
+    },
+    {
+      "question": "Kokios detalės reikalingos apykaklei iš vidutinio storio audinių pasiūti?",
+      "options": [
+        "Viršutinė apykaklė ir apatinė apykaklė",
+        "Viršutinė apykaklė ir klijinis įdėklas",
+        "Viršutinė apykaklė, klijinis įdėklas ir apatinė apykaklė"
+      ],
+      "correct": [2]
+    },
+    {
+      "question": "Kuri apykaklės detalė yra sulaikoma ties kampais?",
+      "options": [
+        "Viršutinė ir apatinė apykaklės detalės",
+        "Viršutinė apykaklė",
+        "Apatinė apykaklė"
+      ],
+      "correct": [1]
+    },
+    {
+      "question": "Kokios detalės reikalingos apykaklei su stova?",
+      "options": [
+        "Viršutinė apykaklė, apatinė apykaklė ir stovė",
+        "Viršutinė apykaklė ir klijinis įdėklas",
+        "Viršutinė apykaklė, stovė ir klijinis įdėklas"
+      ],
+      "correct": [0]
+    },
+    {
+      "question": "Viršutinė ir apatinė apykaklė jungiamos:",
+      "options": [
+        "5–7 mm pločio siūle",
+        "10–12 mm pločio siūle",
+        "15 mm pločio siūle"
+      ],
+      "correct": [0]
+    },
+    {
+      "question": "Koks rankovių prakarpos apdorojimo būdas pavaizduotas paveikslėlyje?",
+      "image": "images/12.png",
+      "options": [
+        "Rankovės užsago prakarpos krašto apdorojimas kraštavimo juostele",
+        "Rankovės užsago prakarpos krašto apdorojimas palenkiamąja siūle",
+        "Rankovės užsago prakarpos apdorojimas priesiuvu"
+      ],
+      "correct": [0]
+    },
+    {
+      "question": "Kokia siūle galima prisiūti rankogalį prie rankovės?",
+      "options": [
+        "Susiūtine",
+        "Uždėtine",
+        "Abu atsakymai teisingi"
+      ],
+      "correct": [2]
+    },
+    {
+      "question": "Išvardykite galimus drabužių užsegimus:",
+      "options": [
+        "Sagomis, užtrauktukais, spaudėmis, užrišami raišteliais",
+        "Tik sagomis ir užtrauktukais",
+        "Tik spaudėmis ir velkro juostelėmis"
+      ],
+      "correct": [0]
+    },
+    {
+      "question": "Užsegimai išpjovose apsiuvu apdorojami:",
+      "options": [
+        "4–5 mm pločio siūle",
+        "10 mm pločio siūle",
+        "10–12 mm pločio siūle"
+      ],
+      "correct": [0]
+    },
+    {
+      "question": "Koks papetės prisiuvimo būdas pavaizduotas paveikslėlyje?",
+      "image": "images/13.png",
+      "options": [
+        "Uždėtine siūle",
+        "Susiūtine siūle",
+        "Apvadine siūle"
+      ],
+      "correct": [0]
+    },
+    {
+      "question": "Kokia apdailos siūlių paskirtis?",
+      "options": [
+        "Skirtos drabužių apdailai bei padeda sukurti konstrukcines linijas",
+        "Naudojamos drabužių detalių kraštams apdoroti",
+        "Skirtos drabužių detalėms sujungti"
+      ],
+      "correct": [0]
+    },
+    {
+      "question": "Koks yra sijono juosmens prisiuvimo siūlės plotis?",
+      "options": [
+        "1,5 cm",
+        "0,5 cm",
+        "0,7–1,0 cm"
+      ],
+      "correct": [2]
+    },
+    {
+      "question": "Prieš išverčiant antkišenius būtina:",
+      "options": [
+        "Apkirpti siūlės užlaidą 5 mm iki peltakio",
+        "Apkirpti siūlės užlaidą ties kampais 2–3 mm iki peltakio",
+        "Apkirpti siūlės užlaidą visu perimetru 2–3 mm iki peltakio"
+      ],
+      "correct": [1]
+    },
+    {
+      "question": "Kokia siūlė siuvama taip: „Detalės kirptinis kraštas pirmiausia atsiūlėjamas, o po to palenkiamas į išvirkščiąją pusę modelyje numatytu atstumu ir peltakiuojamas per atsiūlėtosios siūlės vidurį“?",
+      "options": [
+        "Palenkiamoji siūlė uždaru kraštu",
+        "Palenkiamoji siūlė atviru kraštu",
+        "Apvadinė siūlė atviru kraštu"
+      ],
+      "correct": [1]
+    }
+  ]
+}

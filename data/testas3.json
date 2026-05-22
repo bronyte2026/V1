@@ -1,0 +1,299 @@
+{
+  "title": "Siuvėjo-operatoriaus testas Nr. 3 – Siūlės, medžiagos ir rankiniai darbai",
+  "timeLimit": 30,
+  "questions": [
+    {
+      "question": "Į kokias grupes skirstomos mašininės siūlės?",
+      "options": [
+        "Jungiamosios, kraštinės, apdailos",
+        "Susiūtinės, apsiūtinės, reljefinės",
+        "Palenkiamosios, apvadinės, apdailos"
+      ],
+      "correct": [0]
+    },
+    {
+      "question": "Kokia jungiamųjų siūlių paskirtis?",
+      "options": [
+        "Naudojamos drabužių detalių kraštams apdoroti",
+        "Skirtos drabužių apdailai bei padeda sukurti konstrukcines linijas",
+        "Skirtos drabužių detalėms sujungti"
+      ],
+      "correct": [2]
+    },
+{
+      "question": "Rankinės adatos skirstomos į:",
+      "options": [
+        "Siuvimo, siuvinėjimo, adymo",
+        "siuvimo ir siuvinėjimo",
+        "siuvimo ir adymo"
+      ],
+      "correct": [0]
+    },
+{
+      "question": "Kam skirtos pirmo numerio adatos",
+      "options": [
+        "Vidutinio storio medžiagoms siūti",
+        "plonoms, lengvoms medžiagoms siūti",
+        "storoms, sunkioms medžiagoms, maišams siūti"
+      ],
+      "correct": [1]
+    },
+    {
+      "question": "Termino „prisiūti“ apibūdinimas:",
+      "options": [
+        "Sujungti susiūtine siūle kelias beveik vienodo dydžio detales arba detalių kraštus",
+        "Prijungti mažas detales prie didelių",
+        "Sujungti dvi detales pagal išlenktas arba įlenktas linijas"
+      ],
+      "correct": [1]
+    },
+    {
+      "question": "Termino „išpeltakiuoti“ apibūdinimas:",
+      "options": [
+        "Mašininiu peltakiu sutvirtinti užlaidą siūlei ar palenktam kraštui",
+        "Apsiūti gaminio kirptinius kraštus, apsaugant juos nuo irimo",
+        "Sujungti detalių kraštus, kurie vėliau bus išversti, o siūlių kraštai atsiras viduryje"
+      ],
+      "correct": [0]
+    },
+    {
+      "question": "Dvigubos siūlės siuvimo taisyklės:",
+      "options": [
+        "Dvi siuvinio detalės sudedamos gerosiomis pusėmis į vidų ir susiuvamos reikiamu atstumu nuo kraštų. Siūlės plotis priklauso nuo audinio savybių ir siūlės paskirties",
+        "Dvi siuvinio detalės sudedamos išvirkščiosiomis pusėmis į vidų ir susiuvamos 3–4 mm pločio siūle. Užlaidos kraštai palyginami, siūlė išverčiama į išvirkščiąją pusę ir dar kartą nupeltakiuojama 5–7 mm pločio siūle",
+        "Detalių kraštai užkeičiami vienas už kito 6–10 mm ir susiuvami tiesiuoju (ar zigzaginiu) peltakiu per užkeitimo vidurį"
+      ],
+      "correct": [1]
+    },
+    {
+      "question": "Kokia siūlė siuvama taip: „Detalės kirptinis kraštas pirmiausia atsiūlėjamas, o po to palenkiamas į išvirkščiąją pusę modelyje numatytu atstumu ir peltakiuojamas per atsiūlėtosios siūlės vidurį“?",
+      "options": [
+        "Palenkiamoji siūlė uždaru kraštu",
+        "Palenkiamoji siūlė atviru kraštu",
+        "Apvadinė siūlė atviru kraštu"
+      ],
+      "correct": [1]
+    },
+    {
+      "question": "Kokios siūlės siuvimo eiga pavaizduota paveikslėlyje?",
+      "image": "images/2.png",
+      "options": [
+        "Dvigubos siūlės",
+        "Baltininės siūlės",
+        "Apsiūlėjimo siūlės"
+      ],
+      "correct": [1]
+    },
+    {
+      "question": "Kokia siūlė pavaizduota paveikslėlyje?",
+      "image": "images/3.png",
+      "options": [
+        "Uždėtinė uždaru kraštu",
+        "Uždėtinė atviru kraštu",
+        "Susiūtinė"
+      ],
+      "correct": [1]
+    },
+    {
+      "question": "Kokios siūlės siuvimo seka parodyta paveikslėlyje?",
+      "image": "images/4.png",
+      "options": [
+        "Apvadinės",
+        "Dvigubos",
+        "Palenkiamosios uždaru kraštu"
+      ],
+      "correct": [1]
+    },
+    {
+      "question": "Kokia siūlė pavaizduota paveikslėlyje?",
+      "image": "images/5.png",
+      "options": [
+        "Susiūtinė siūlė",
+        "Išpeltakiuotinė siūlė",
+        "Užpeltakiuotinė siūlė"
+      ],
+      "correct": [2]
+    },
+    {
+      "question": "Kokia siūlė pavaizduota paveikslėlyje?",
+      "image": "images/6.png",
+      "options": [
+        "Palenkiamoji uždaru kraštu",
+        "Apvadinė",
+        "Palenkiamoji atviru kraštu"
+      ],
+      "correct": [2]
+    },
+    {
+      "question": "Kas yra rankiniai darbai?",
+      "options": [
+        "Darbai, atliekami lygintuvais ir presais",
+        "Įvairūs žymėjimai",
+        "Detalių ir gaminių išvertimas į kitą pusę, valymas",
+        "Darbo vietos sutvarkymas"
+      ],
+      "correct": [1, 2]
+    },
+    {
+      "question": "Kokie dygsniai vadinami paprastaisiais?",
+      "options": [
+        "Tiesieji, įstrižieji, kilpiškieji, kryžminiai",
+        "Kilpų išsiuvimo, įtvirčiai",
+        "Kryžminiai, kiti specialieji"
+      ],
+      "correct": [0]
+    },
+    {
+      "question": "Kam skirti tiesieji sudaigstymo dygsniai?",
+      "options": [
+        "Detalėms (ypač slidžių audinių) tvirčiau sujungti kampuose",
+        "Linijoms ir ženklams ant simetrinių detalių perkelti",
+        "Detalėms laikinai sujungti, suraukti, atskiroms linijoms žymėti"
+      ],
+      "correct": [2]
+    },
+    {
+      "question": "Kam skirti įstrižieji sudaigstymo dygsniai?",
+      "options": [
+        "Detalėms tvirčiau sujungti (ypač iš slidžių audinių) kampuose",
+        "Linijoms ir ženklams ant simetrinių detalių perkelti",
+        "Detalėms laikinai sujungti, suraukti"
+      ],
+      "correct": [0]
+    },
+    {
+      "question": "Paprastieji susiuvimo (mašininiai) dygsniai skirti:",
+      "options": [
+        "Drabužio priekiniams, apykaklės, atvartų ir kt. kraštams sutvirtinti bei apdailinti",
+        "Detalėms galutinai susiūti, kai mašina pasiekti nepatogu",
+        "Kirptiniams kraštams, kilpų angoms apmėtyti"
+      ],
+      "correct": [1]
+    },
+    {
+      "question": "Specialieji rankiniai dygsniai skirti:",
+      "options": [
+        "Kilpų, kišenių bei kitų angų galams sutvirtinti",
+        "Kilpų angoms apmėtyti",
+        "Sagoms, kitiems užsegimo ar dekoratyviniams elementams pritvirtinti"
+      ],
+      "correct": [2]
+    },
+    {
+      "question": "Ką reiškia terminas „sudaigstyti“?",
+      "options": [
+        "Sujungti detales daigstymo dygsniais pagal ovalų kontūrą",
+        "Laikinai sujungti dvi panašaus dydžio detales daigstymo dygsniais",
+        "Perkelti linijas iš vienos detalės į kitą kopijavimo dygsniais"
+      ],
+      "correct": [1]
+    },
+    {
+      "question": "Koks įrankis naudojamas, norint apsaugoti siuvėjo pirštą nuo sužeidimų, dirbant su rankinėmis siuvimo adatomis?",
+      "options": [
+        "Antpirštis",
+        "Dantytasis ratukas",
+        "Audinio skiautė",
+        "Pleistras"
+      ],
+      "correct": [0]
+    },
+    {
+      "question": "Kam skirtos pirmo numerio rankinės adatos?",
+      "options": [
+        "Plonoms, lengvoms medžiagoms siūti",
+        "Storiems, sunkioms medžiagoms, maišams siūti",
+        "Vidutinio storio medžiagoms siūti"
+      ],
+      "correct": [0]
+    },
+    {
+      "question": "Kokie yra nežymūs audinio defektai? Pažymėkite visus tinkamus variantus.",
+      "options": [
+        "Blizgesys",
+        "Pūko išretėjimas",
+        "Valai audinio kraštuose",
+        "Tąsumas",
+        "Glamžymasis",
+        "Metmenų ruožuotumas",
+        "Nežymus spalvos pasikeitimas kai kuriose vietose",
+        "Skylės",
+        "Užterštumas",
+        "Ataudų nuosmukos",
+        "Ryškios dėmės"
+      ],
+      "correct": [0, 1, 6, 8]
+    },
+    {
+      "question": "Kaip klasifikuojami tekstiliniai pluoštai?",
+      "options": [
+        "Augaliniai",
+        "Sintetiniai",
+        "Cheminiai",
+        "Dirbtiniai",
+        "Natūralūs"
+      ],
+      "correct": [3, 4]
+    },
+    {
+      "question": "Kas yra metmenys?",
+      "options": [
+        "Siūlai, audinyje išsidėstę išilgai",
+        "Siūlai, audinyje išsidėstę skersai",
+        "Audinio kraštai",
+        "Daigstymo siūlai"
+      ],
+      "correct": [0]
+    },
+    {
+      "question": "Kokios yra pluošto higroskopiškumo savybės bruožai? Pažymėkite du tinkamus atsakymus.",
+      "options": [
+        "Atsparus įvairių tirpiklių poveikiui",
+        "Pailgėja dėl tempimo jėgos",
+        "Sugeria drėgmę iš aplinkos",
+        "Išgarina drėgmę į aplinką"
+      ],
+      "correct": [2, 3]
+    },
+    {
+      "question": "Kodėl audinį prieš kirpimą rekomenduojama išlyginti ir nuplauti?",
+      "options": [
+        "Kad susitraukimas įvyktų prieš siuvimą ir drabužis nesideformuotų po pirmo skalbimo",
+        "Kad būtų gražesnė spalva",
+        "Kad būtų lengviau kirpti",
+        "Tik dėl estetikos"
+      ],
+      "correct": [0]
+    },
+    {
+      "question": "Kokie simptomai rodo netinkamą siūlų įtempimą siuvimo mašinoje?",
+      "options": [
+        "Siūlė raukšlėjasi arba siūlai lūžta",
+        "Siūlė visada lygi",
+        "Adatos nereikia keisti",
+        "Mašina dirba tyliai"
+      ],
+      "correct": [0]
+    },
+    {
+      "question": "Kodėl prieš lyginant reikia patikrinti lyginimo režimą ant medžiagos gabalėlio?",
+      "options": [
+        "Patikrinama, ar nesikeičia medžiagos struktūra",
+        "Patikrinama, kaip tempiasi audinys",
+        "Norima palengvinti audinio sukirpimą",
+        "Patikrinamas vandens garų sugeriamumas"
+      ],
+      "correct": [0]
+    },
+    {
+      "question": "Kas atsitiks, jei prispaudimo kojelės padelis bus šiurkštus?",
+      "options": [
+        "Nutrūks siūlas",
+        "Nulūš adata",
+        "Susigadins audinys",
+        "Išsikreivins siūlė"
+      ],
+      "correct": [2]
+    }
+  ]
+}
